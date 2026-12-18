@@ -1,0 +1,168 @@
+<!--{"page":"home","file":"index.html"}-->
+<!-- ═════════ A. HERO ═════════ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal" data-t="home.eyebrow"></p>
+      <h1 class="hero-title reveal" data-t="home.h1"></h1>
+      <p class="hero-alt reveal" dir="auto" data-t="home.alt"></p>
+      <p class="hero-lead reveal" data-t="home.lead"></p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="{{wa}}" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book"></span></a>
+        <a class="btn btn-ghost" href="services.html"><span data-t="cta.discover"></span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure class="arch arch-xl hero-arch">
+        <img src="{{img:hero:1400}}" width="900" height="1150" fetchpriority="high" data-t-attr="alt:home.heroImg">
+      </figure>
+      <figure class="hero-round">
+        <img src="{{img:heroSmall:600}}" width="400" height="400" loading="lazy" data-t-attr="alt:home.heroImg2">
+      </figure>
+      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="ringPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text direction="ltr" unicode-bidi="embed"><textPath href="#ringPath">CABINET DENTAIRE · DR. YAACOUB · TAMANRASSET ·</textPath></text>
+      </svg>
+      <a class="hero-badge" href="{{wa}}" data-wa target="_blank" rel="noopener">
+        <span class="hero-badge-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span>
+        <span><span class="hero-badge-label" data-t="home.badge"></span><span class="hero-badge-num" dir="ltr">{{cfg:mobileDisplay}}</span></span>
+      </a>
+    </div>
+  </div>
+  <div class="container">
+    <ul class="info-strip reveal">
+      <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><div><span class="info-label" data-t="common.addressLabel"></span><span data-t="common.addressShort"></span></div></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><div><span class="info-label" data-t="common.mobile"></span><a href="tel:{{cfg:mobileTel}}" dir="ltr">{{cfg:mobileDisplay}}</a></div></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><div><span class="info-label" data-t="common.landline"></span><a href="tel:{{cfg:landlineTel}}" dir="ltr">{{cfg:landlineDisplay}}</a></div></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><div><span class="info-label" data-t="common.hoursLabel"></span><span data-t="common.hours"></span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═════════ B. TRUST / INTRO ═════════ -->
+<section class="section intro">
+  <div class="container intro-grid">
+    <div class="intro-head">
+      <p class="eyebrow reveal" data-t="home.intro.eyebrow"></p>
+      <h2 class="h2 reveal" data-t="home.intro.title"></h2>
+    </div>
+    <div class="intro-body">
+      <p class="lead reveal" data-t="home.intro.text"></p>
+      <div class="intro-count reveal"><span class="count-num">07</span><span class="count-label" data-t="home.intro.count"></span></div>
+    </div>
+  </div>
+  <div class="container">
+    <ul class="pillars">
+      <li class="pillar reveal"><span class="pillar-num">I</span><h3 data-t="home.p1.t"></h3><p data-t="home.p1.d"></p></li>
+      <li class="pillar reveal"><span class="pillar-num">II</span><h3 data-t="home.p2.t"></h3><p data-t="home.p2.d"></p></li>
+      <li class="pillar reveal"><span class="pillar-num">III</span><h3 data-t="home.p3.t"></h3><p data-t="home.p3.d"></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═════════ C. FEATURED SERVICES ═════════ -->
+<section class="section services-index">
+  <div class="container">
+    <div class="section-head split">
+      <div>
+        <p class="eyebrow reveal" data-t="home.svc.eyebrow"></p>
+        <h2 class="h2 reveal" data-t="home.svc.title"></h2>
+      </div>
+      <div class="section-head-aside reveal">
+        <p data-t="home.svc.text"></p>
+        <a class="link-arrow" href="services.html"><span data-t="home.svc.all"></span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="svc-index">
+      <div class="svc-preview" aria-hidden="true">
+        <figure class="arch svc-preview-frame">
+          <img src="{{img:svc1:900}}" width="700" height="880" loading="lazy" alt="" data-preview-img>
+        </figure>
+      </div>
+      <ol class="svc-list">
+        <li><a href="services.html#svc1" data-preview="{{img:svc1:900}}"><span class="svc-num">01</span><span class="svc-text"><span class="svc-name" data-t="svc1.name"></span><span class="svc-short" data-t="svc1.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc2" data-preview="{{img:svc2:900}}"><span class="svc-num">02</span><span class="svc-text"><span class="svc-name" data-t="svc2.name"></span><span class="svc-short" data-t="svc2.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc3" data-preview="{{img:svc3:900}}"><span class="svc-num">03</span><span class="svc-text"><span class="svc-name" data-t="svc3.name"></span><span class="svc-short" data-t="svc3.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc4" data-preview="{{img:svc4:900}}"><span class="svc-num">04</span><span class="svc-text"><span class="svc-name" data-t="svc4.name"></span><span class="svc-short" data-t="svc4.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc5" data-preview="{{img:svc5:900}}"><span class="svc-num">05</span><span class="svc-text"><span class="svc-name" data-t="svc5.name"></span><span class="svc-short" data-t="svc5.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc6" data-preview="{{img:svc6:900}}"><span class="svc-num">06</span><span class="svc-text"><span class="svc-name" data-t="svc6.name"></span><span class="svc-short" data-t="svc6.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="services.html#svc7" data-preview="{{img:svc7:900}}"><span class="svc-num">07</span><span class="svc-text"><span class="svc-name" data-t="svc7.name"></span><span class="svc-short" data-t="svc7.short"></span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span data-t="svc1.name"></span><i></i><span data-t="svc2.name"></span><i></i><span data-t="svc3.name"></span><i></i><span data-t="svc4.name"></span><i></i><span data-t="svc5.name"></span><i></i><span data-t="svc6.name"></span><i></i><span data-t="svc7.name"></span><i></i>
+    <span data-t="svc1.name"></span><i></i><span data-t="svc2.name"></span><i></i><span data-t="svc3.name"></span><i></i><span data-t="svc4.name"></span><i></i><span data-t="svc5.name"></span><i></i><span data-t="svc6.name"></span><i></i><span data-t="svc7.name"></span><i></i>
+  </div>
+</div>
+
+<!-- ═════════ D. DOCTOR PREVIEW ═════════ -->
+<section class="section doctor">
+  <div class="container doctor-grid">
+    <figure class="arch portrait-placeholder reveal">
+      <!-- Replace this placeholder with the doctor's real portrait: <img src="..." alt="الدكتورة يعقوب"> -->
+      <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width=".8" stroke-linecap="round"/><circle cx="20" cy="12.5" r=".8" fill="var(--gold)"/></svg>
+      <figcaption data-t="common.portrait"></figcaption>
+    </figure>
+    <div class="doctor-copy">
+      <p class="eyebrow reveal" data-t="home.doc.eyebrow"></p>
+      <h2 class="h2 doctor-name reveal" data-t="brand.name"></h2>
+      <p class="doctor-role reveal" data-t="home.doc.role"></p>
+      <p class="lead reveal" data-t="home.doc.text"></p>
+      <a class="link-arrow reveal" href="about.html"><span data-t="home.doc.more"></span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ E. CLINIC EXPERIENCE ═════════ -->
+<section class="section experience">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal" data-t="home.exp.eyebrow"></p>
+      <h2 class="h2 reveal" data-t="home.exp.title"></h2>
+    </div>
+    <ol class="exp-grid">
+      <li class="exp-card reveal"><figure class="exp-img"><img src="{{img:exp1:800}}" width="600" height="760" loading="lazy" data-t-attr="alt:home.e1.t"></figure><span class="exp-num">01</span><h3 data-t="home.e1.t"></h3><p data-t="home.e1.d"></p></li>
+      <li class="exp-card reveal"><figure class="exp-img"><img src="{{img:exp2:800}}" width="600" height="760" loading="lazy" data-t-attr="alt:home.e2.t"></figure><span class="exp-num">02</span><h3 data-t="home.e2.t"></h3><p data-t="home.e2.d"></p></li>
+      <li class="exp-card reveal"><figure class="exp-img"><img src="{{img:exp3:800}}" width="600" height="760" loading="lazy" data-t-attr="alt:home.e3.t"></figure><span class="exp-num">03</span><h3 data-t="home.e3.t"></h3><p data-t="home.e3.d"></p></li>
+      <li class="exp-card reveal"><figure class="exp-img"><img src="{{img:exp4:800}}" width="600" height="760" loading="lazy" data-t-attr="alt:home.e4.t"></figure><span class="exp-num">04</span><h3 data-t="home.e4.t"></h3><p data-t="home.e4.d"></p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═════════ G. TESTIMONIALS (structure only — no invented reviews) ═════════ -->
+{{if:showTestimonials}}
+<section class="section testimonials" data-testimonials>
+  <div class="container testimonials-inner">
+    <p class="eyebrow center reveal" data-t="home.t.eyebrow"></p>
+    <h2 class="h2 center reveal" data-t="home.t.title"></h2>
+    <!-- To add a real testimonial (with the patient's consent), duplicate a <blockquote class="testimonial"> inside .testimonial-list:
+         <blockquote class="testimonial"><p>…</p><footer>— Name</footer></blockquote> -->
+    <div class="testimonial-list">
+      <div class="testimonial-empty reveal">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p data-t="home.t.placeholder"></p>
+      </div>
+    </div>
+  </div>
+</section>
+{{/if}}
+
+<!-- ═════════ F. APPOINTMENT CTA ═════════ -->
+<section class="cta-band">
+  <div class="container cta-grid">
+    <div>
+      <p class="eyebrow eyebrow-light reveal" data-t="cta.band.eyebrow"></p>
+      <h2 class="h2 reveal" data-t="cta.band.title"></h2>
+      <p class="cta-text reveal" data-t="cta.band.text"></p>
+    </div>
+    <div class="cta-actions reveal">
+      <a class="btn btn-gold" href="{{wa}}" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.whatsapp"></span></a>
+      <a class="btn btn-outline-light" href="tel:{{cfg:mobileTel}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">{{cfg:mobileDisplay}}</span></a>
+      <a class="btn btn-outline-light" href="tel:{{cfg:landlineTel}}"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">{{cfg:landlineDisplay}}</span></a>
+    </div>
+  </div>
+</section>

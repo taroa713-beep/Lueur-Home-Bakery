@@ -1,0 +1,106 @@
+<!--{"page":"contact","file":"contact.html"}-->
+<section class="page-hero page-hero-compact">
+  <div class="container">
+    <nav class="breadcrumb reveal" data-t-attr="aria-label:common.breadcrumb"><a href="index.html" data-t="common.breadHome"></a><span aria-hidden="true">/</span><span aria-current="page" data-t="nav.contact"></span></nav>
+    <div class="section-head split">
+      <div>
+        <p class="eyebrow reveal" data-t="con.hero.eyebrow"></p>
+        <h1 class="page-title reveal" data-t="con.hero.title"></h1>
+      </div>
+      <p class="lead section-head-aside reveal" data-t="con.hero.text"></p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section">
+  <div class="container contact-grid">
+    <div class="contact-side">
+      <!-- Primary channel: WhatsApp -->
+      <div class="wa-card reveal">
+        <div class="wa-card-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></div>
+        <h2 class="h3" data-t="con.wa.title"></h2>
+        <p data-t="con.wa.text"></p>
+        <a class="wa-card-num" href="{{wa}}" data-wa target="_blank" rel="noopener" dir="ltr">{{cfg:mobileDisplay}}</a>
+        <a class="btn btn-gold btn-block" href="{{wa}}" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="con.wa.btn"></span></a>
+      </div>
+
+      <h2 class="visually-hidden" data-t="con.details"></h2>
+      <ul class="contact-list reveal">
+        <li>
+          <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>
+          <div><span class="info-label" data-t="common.mobile"></span><a href="tel:{{cfg:mobileTel}}" dir="ltr">{{cfg:mobileDisplay}}</a></div>
+        </li>
+        <li>
+          <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>
+          <div><span class="info-label" data-t="common.landline"></span><a href="tel:{{cfg:landlineTel}}" dir="ltr">{{cfg:landlineDisplay}}</a></div>
+        </li>
+        <li>
+          <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
+          <div><span class="info-label" data-t="common.addressLabel"></span><address data-t="common.address"></address></div>
+        </li>
+        <li>
+          <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
+          <div><span class="info-label" data-t="common.hoursLabel"></span><span data-t="common.hours"></span></div>
+        </li>
+        <li>
+          <svg class="i" aria-hidden="true"><use href="#i-fb"/></svg>
+          <div><span class="info-label" data-t="common.facebook"></span><a href="{{cfg:facebookUrl}}" target="_blank" rel="noopener" data-t="con.fb.link"></a></div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Standalone form: composes a WhatsApp message (no backend, no fake booking).
+         In WordPress this block is replaced by a WPForms form with the same fields. -->
+    <div class="form-card reveal">
+      <h2 class="h3" data-t="con.form.title"></h2>
+      <p class="form-intro" data-t="con.form.text"></p>
+      <form class="contact-form" data-contact-form novalidate>
+        <div class="field">
+          <label for="f-name" data-t="form.name"></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="field-error" id="f-name-err" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-phone" data-t="form.phone"></label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr" placeholder="06 00 00 00 00" required>
+          <p class="field-error" id="f-phone-err" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-email"><span data-t="form.email"></span> <span class="optional" data-t="form.optional"></span></label>
+          <input id="f-email" name="email" type="email" autocomplete="email" dir="ltr">
+          <p class="field-error" id="f-email-err" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-message" data-t="form.message"></label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+          <p class="field-error" id="f-message-err" aria-live="polite"></p>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="form.submit"></span></button>
+        <p class="form-privacy" data-t="form.privacy"></p>
+        <p class="form-status" role="status" data-form-status></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section map-section">
+  <div class="container">
+    <div class="map-card reveal">
+      <div class="map-info">
+        <p class="eyebrow" data-t="con.map.title"></p>
+        <h2 class="h3" data-t="common.addressShort"></h2>
+        <p data-t="common.address"></p>
+        <p class="map-landmark"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-t="con.map.landmark"></span></p>
+        <a class="btn btn-primary" href="{{cfg:mapsLink}}" target="_blank" rel="noopener"><span data-t="con.map.btn"></span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <!-- Google Maps embed placeholder: set "mapsEmbedSrc" in site.config.json to the iframe src from Google Maps › Share › Embed a map -->
+      <div class="map-embed" data-map-embed data-src="{{cfg:mapsEmbedSrc}}">
+        <div class="map-placeholder">
+          <svg class="map-lines" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 210 C80 190 120 240 200 200 S330 120 400 150" /><path d="M0 90 C90 110 150 60 230 90 S350 170 400 140"/><path d="M120 0 C130 90 90 160 140 300"/><path d="M290 0 C270 80 320 200 280 300"/></svg>
+          <span class="map-pin"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <p data-t="con.map.placeholder"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
