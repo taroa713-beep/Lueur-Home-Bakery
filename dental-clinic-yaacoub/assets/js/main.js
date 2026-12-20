@@ -294,6 +294,55 @@
     });
   }
 
+
+  /* ---------------- V2: quick booking bar, booking form, carousel ---------------- */
+  function serviceText(v) {
+    if (!v) return '';
+    return strip(v === 'other' ? t('v2.bar.other') : t(v + '.name'));
+  }
+  var quick = document.querySelector('[data-quick-book]');
+  if (quick) {
+    quick.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var sv = serviceText(quick.elements.service.value);
+      window.open(wa(sv ? t('wa.service') + sv : t('wa.default')), '_blank', 'noopener');
+    });
+  }
+  var book = document.querySelector('[data-book-form]');
+  if (book) {
+    var bstat = book.querySelector('[data-book-status]');
+    book.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var el = book.elements, bad = null;
+      [el.name, el.phone].forEach(function (i) {
+        var invalid = !i.value.trim() || (i === el.phone && !/^[+\d][\d\s().-]{7,}$/.test(i.value.trim()));
+        i.classList.toggle('is-invalid', invalid);
+        i.setAttribute('aria-invalid', String(invalid));
+        if (invalid && !bad) bad = i;
+      });
+      if (bad) { bstat.textContent = strip(t(bad === el.phone && el.phone.value.trim() ? 'form.err.phone' : 'form.err.required')); bad.focus(); return; }
+      var lines = [strip(t('form.wa.intro')), '',
+        strip(t('form.name')) + ': ' + el.name.value.trim(),
+        strip(t('form.phone')) + ': ' + el.phone.value.trim()];
+      var sv = serviceText(el.service.value);
+      if (sv) lines.push(strip(t('v2.service')) + ': ' + sv);
+      bstat.textContent = strip(t('form.ok'));
+      window.open(wa(lines.join('\n')), '_blank', 'noopener');
+    });
+  }
+  var car = document.querySelector('[data-carousel]');
+  if (car) {
+    function step(dir) {
+      var item = car.querySelector('.car-item');
+      var w = item ? item.getBoundingClientRect().width + 20 : 300;
+      var rtl = html.dir === 'rtl';
+      car.scrollBy({ left: dir * w * (rtl ? -1 : 1), behavior: 'smooth' });
+    }
+    var prevB = document.querySelector('[data-car-prev]'), nextB = document.querySelector('[data-car-next]');
+    if (prevB) prevB.addEventListener('click', function () { step(-1); });
+    if (nextB) nextB.addEventListener('click', function () { step(1); });
+  }
+
   /* ---------------- Google Maps embed (if configured) ---------------- */
   var map = document.querySelector('[data-map-embed]');
   if (map && map.getAttribute('data-src')) {

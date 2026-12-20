@@ -26,17 +26,9 @@
 
 <body class="page-home">
 <a class="skip-link" href="#main" data-t="skip">تخطي إلى المحتوى</a>
-<div class="topbar">
-  <div class="container topbar-inner">
-    <p class="topbar-item"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-t="common.addressShort">حي سيرسوف، تمنراست</span></p>
-    <div class="topbar-links">
-      <a class="topbar-item" href="tel:+21344841199"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">044 84 11 99</span></a>
-      <a class="topbar-item" href="https://www.facebook.com/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-fb"/></svg><span data-t="common.facebook">فيسبوك</span></a>
-    </div>
-  </div>
-</div>
 <header class="site-header" data-header>
-  <div class="container header-inner">
+  <div class="container">
+  <div class="header-inner">
     <a class="brand" href="index.html" data-t-attr="aria-label:brand.full" aria-label="عيادة طب الأسنان — الدكتورة يعقوب">
       <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="12.5" r="1.3" fill="var(--gold)"/></svg>
       <span class="brand-text"><span class="brand-name" data-t="brand.name">الدكتورة يعقوب</span><span class="brand-tag" data-t="brand.tag">عيادة طب الأسنان · تمنراست</span></span>
@@ -51,6 +43,10 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <div class="header-social">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" data-t-attr="aria-label:common.facebook" aria-label="فيسبوك"><svg class="i" aria-hidden="true"><use href="#i-fb"/></svg></a>
+        <a href="tel:+21344841199" data-t-attr="aria-label:cta.call" aria-label="اتصلي بالعيادة"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></a>
+      </div>
       <div class="lang-switch" role="group" data-t-attr="aria-label:nav.lang" aria-label="اختيار اللغة">
         <button type="button" data-lang-btn="ar" lang="ar">عربي</button>
         <button type="button" data-lang-btn="fr" lang="fr">FR</button>
@@ -59,6 +55,7 @@
       <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open data-t-attr="aria-label:common.openMenu" aria-label="فتح القائمة"><span></span><span></span></button>
     </div>
+  </div>
   </div>
 </header>
 
@@ -93,148 +90,249 @@
 </div>
 
 <main id="main">
-<!-- ═════════ A. HERO ═════════ -->
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow reveal" data-t="home.eyebrow">طب وجراحة الأسنان — تمنراست</p>
-      <h1 class="hero-title reveal" data-t="home.h1">ابتسامتك تستحق <em>عناية خاصة</em></h1>
-      <p class="hero-alt reveal" dir="auto" data-t="home.alt">Votre sourire mérite une attention particulière.</p>
-      <p class="hero-lead reveal" data-t="home.lead">في عيادة الدكتورة يعقوب، نجمع بين الإصغاء والدقة والهدوء لنقدّم لكم رعاية سنية متكاملة، من الوقاية إلى الجراحة، في أجواء تبعث على الطمأنينة.</p>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></a>
-        <a class="btn btn-ghost" href="services.html"><span data-t="cta.discover">اكتشفي خدماتنا</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<!-- ═════════ HERO — rounded photo card with floating glass panels ═════════ -->
+<section class="hero2">
+  <div class="container">
+    <div class="hero-card">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=2000&q=72" width="1600" height="1000" fetchpriority="high" data-t-attr="alt:home.heroImg" alt="عيادة أسنان هادئة ومضيئة">
+      <span class="hero-shade" aria-hidden="true"></span>
+
+      <!-- Booking bar (glass) -->
+      <form class="book-bar glass" data-quick-book data-t-attr="aria-label:v2.bar.form" aria-label="حجز سريع عبر واتساب">
+        <div class="bar-item">
+          <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
+          <span><span class="bar-label" data-t="v2.bar.loc">الموقع</span><span class="bar-value" data-t="v2.bar.city">تمنراست</span></span>
+        </div>
+        <label class="bar-item bar-select">
+          <svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>
+          <span><span class="bar-label" data-t="v2.bar.svc">الخدمة</span>
+          <select name="service" class="bar-value">
+            <option value="" data-t="v2.bar.choose">اختاري الخدمة</option>
+            <option value="svc1" data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</option>
+            <option value="svc2" data-t="svc2.name">إزالة الجير وتنظيف الأسنان</option>
+            <option value="svc3" data-t="svc3.name">حشو الأسنان</option>
+            <option value="svc4" data-t="svc4.name">تبييض الأسنان</option>
+            <option value="svc5" data-t="svc5.name">علاج وجراحة الأسنان</option>
+            <option value="svc6" data-t="svc6.name">قلع الأسنان البسيط والجراحي</option>
+            <option value="svc7" data-t="svc7.name">تقويم الأسنان</option>
+            <option value="other" data-t="v2.bar.other">استشارة عامة</option>
+          </select></span>
+        </label>
+        <div class="bar-item">
+          <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
+          <span><span class="bar-label" data-t="v2.bar.hours">أوقات الاستقبال</span><span class="bar-value" data-t="v2.bar.hoursVal">اتصلي للاستفسار</span></span>
+        </div>
+        <button class="btn btn-primary bar-btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></button>
+      </form>
+
+      <!-- Vertical icon rail -->
+      <nav class="hero-rail glass" data-t-attr="aria-label:nav.primary" aria-label="القائمة الرئيسية">
+        <a href="index.html" class="is-active" data-t-attr="aria-label:nav.home" aria-label="الرئيسية"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></a>
+        <a href="services.html" data-t-attr="aria-label:nav.services" aria-label="الخدمات"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></a>
+        <a href="gallery.html" data-t-attr="aria-label:nav.gallery" aria-label="المعرض"><svg class="i" aria-hidden="true"><use href="#i-image"/></svg></a>
+        <a href="contact.html" data-t-attr="aria-label:nav.contact" aria-label="اتصل بنا"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        <span class="rail-sep" aria-hidden="true"></span>
+        <a href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener" data-t-attr="aria-label:cta.whatsapp" aria-label="تواصلي عبر واتساب"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></a>
+      </nav>
+
+      <div class="hero-copy2">
+        <p class="eyebrow eyebrow-light reveal" data-t="home.eyebrow">طب وجراحة الأسنان — تمنراست</p>
+        <h1 class="hero-title reveal" data-t="home.h1">ابتسامتك تستحق <em>عناية خاصة</em></h1>
+        <p class="hero-alt reveal" dir="auto" data-t="home.alt">Votre sourire mérite une attention particulière.</p>
+        <p class="hero-lead reveal" data-t="home.lead">في عيادة الدكتورة يعقوب، نجمع بين الإصغاء والدقة والهدوء لنقدّم لكم رعاية سنية متكاملة، من الوقاية إلى الجراحة، في أجواء تبعث على الطمأنينة.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-light" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></a>
+          <a class="btn btn-glass" href="services.html"><span data-t="cta.discover">اكتشفي خدماتنا</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Glass card: complete care -->
+      <a class="glass-card care-card glass reveal" href="services.html">
+        <span class="care-t" data-t="v2.care.t">رعاية متكاملة في مكان واحد</span>
+        <span class="care-d" data-t="v2.care.d">من الوقاية إلى الجراحة، سبع خدمات لصحة ابتسامتك.</span>
+        <span class="care-row">
+          <span class="care-num">07<small data-t="v2.care.label">خدمات</small></span>
+          <span class="care-thumbs" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=160&q=72" alt="" width="44" height="44" loading="lazy"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=160&q=72" alt="" width="44" height="44" loading="lazy"><img src="https://images.unsplash.com/photo-1468493858157-0da44aaf1d13?auto=format&fit=crop&w=160&q=72" alt="" width="44" height="44" loading="lazy">
+          </span>
+          <span class="round-btn"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </span>
+      </a>
+
+      <!-- Glass card: clinic -->
+      <div class="glass-card clinic-card glass reveal">
+        <div class="clinic-top">
+          <span class="clinic-t" data-t="v2.clinic.t">عيادة الدكتورة يعقوب</span>
+          <a class="round-btn round-btn-light" href="contact.html" data-t-attr="aria-label:nav.contact" aria-label="اتصل بنا"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <p class="clinic-addr"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-t="v2.clinic.d">طب وجراحة الأسنان في حي سيرسوف، طريق موبيليس، وراء مدرسة 5 جويلية.</span></p>
+        <ul class="clinic-meta">
+          <li><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><a href="tel:+213676603601" dir="ltr">+213 676 60 36 01</a></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+21344841199" dir="ltr">044 84 11 99</a></li>
+        </ul>
+        <div class="clinic-actions">
+          <a href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span><span data-t="common.whatsapp">واتساب</span></a>
+          <a href="tel:+213676603601"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span data-t="cta.call">اتصلي بالعيادة</span></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Hay+Sersouf+Tamanrasset+Algeria" target="_blank" rel="noopener"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span data-t="v2.map">الخريطة</span></a>
+        </div>
+      </div>
+
+      <span class="hero-seal" aria-hidden="true">
+        <svg viewBox="0 0 40 48"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="12.5" r="1.6" fill="var(--gold)"/></svg>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ SERVICES — icon cards ═════════ -->
+<section class="section svc2">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal" data-t="home.svc.eyebrow">خدماتنا</p>
+      <h2 class="h2 reveal" data-t="home.svc.title">سبعة مجالات <em>لرعاية ابتسامتك</em></h2>
+      <p class="lead reveal" data-t="v2.svc.sub">نقدّم لكم مجموعة متكاملة من خدمات طب الأسنان بعناية ودقة.</p>
+    </div>
+    <ul class="svc-cards">
+      <li class="reveal"><a class="svc-card" href="services.html#svc1">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc1"/></svg></span>
+        <span class="svc-card-num">01</span>
+        <h3 class="svc-card-t" data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</h3>
+        <p class="svc-card-d" data-t="svc1.short">تعويض الأسنان المفقودة أو المتضررة لاستعادة المضغ وتناسق الابتسامة.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc2">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc2"/></svg></span>
+        <span class="svc-card-num">02</span>
+        <h3 class="svc-card-t" data-t="svc2.name">إزالة الجير وتنظيف الأسنان</h3>
+        <p class="svc-card-d" data-t="svc2.short">إزالة الجير والترسبات للحفاظ على صحة اللثة ونظافة الأسنان.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc3">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc3"/></svg></span>
+        <span class="svc-card-num">03</span>
+        <h3 class="svc-card-t" data-t="svc3.name">حشو الأسنان</h3>
+        <p class="svc-card-d" data-t="svc3.short">علاج التسوس وترميم السن بمادة حشو مناسبة.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc4">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc4"/></svg></span>
+        <span class="svc-card-num">04</span>
+        <h3 class="svc-card-t" data-t="svc4.name">تبييض الأسنان</h3>
+        <p class="svc-card-d" data-t="svc4.short">تفتيح لون الأسنان بعد التأكد من ملاءمة العلاج لحالتكم.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc5">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc5"/></svg></span>
+        <span class="svc-card-num">05</span>
+        <h3 class="svc-card-t" data-t="svc5.name">علاج وجراحة الأسنان</h3>
+        <p class="svc-card-d" data-t="svc5.short">رعاية شاملة لصحة الفم، من العلاجات اليومية إلى التدخلات الجراحية.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc6">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc6"/></svg></span>
+        <span class="svc-card-num">06</span>
+        <h3 class="svc-card-t" data-t="svc6.name">قلع الأسنان البسيط والجراحي</h3>
+        <p class="svc-card-d" data-t="svc6.short">قلع السن عندما يكون الحل الأنسب، بعناية وهدوء.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card" href="services.html#svc7">
+        <span class="svc-icon"><svg aria-hidden="true"><use href="#i-svc7"/></svg></span>
+        <span class="svc-card-num">07</span>
+        <h3 class="svc-card-t" data-t="svc7.name">تقويم الأسنان</h3>
+        <p class="svc-card-d" data-t="svc7.short">تصحيح وضعية الأسنان والفكين لابتسامة أكثر انتظاماً.</p>
+        <span class="svc-card-more"><span data-t="common.learnMore">اقرئي المزيد</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+      <li class="reveal"><a class="svc-card svc-card-cta" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener">
+        <span class="svc-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span>
+        <h3 class="svc-card-t" data-t="cta.band.eyebrow">المواعيد</h3>
+        <p class="svc-card-d" data-t="cta.band.text">راسلينا عبر واتساب أو اتصلي بالعيادة لتحديد موعدك.</p>
+        <span class="svc-card-more"><span data-t="cta.book">احجزي موعدك</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═════════ WHY US ═════════ -->
+<section class="why">
+  <div class="container">
+    <div class="why-card reveal">
+      <div class="why-brand">
+        <svg class="why-mark" viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="12.5" r="1.3" fill="var(--gold)"/></svg>
+        <span class="brand-name" data-t="brand.name">الدكتورة يعقوب</span>
+        <span class="brand-tag" data-t="brand.tag">عيادة طب الأسنان · تمنراست</span>
+      </div>
+      <div class="why-body">
+        <h2 class="h3" data-t="v2.why.title">لماذا عيادة <em>الدكتورة يعقوب</em>؟</h2>
+        <ul class="why-list">
+          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><h3 data-t="home.e2.t">إصغاء وشرح</h3><p data-t="home.e2.d">نشرح التشخيص والخيارات المتاحة قبل أي علاج.</p></li>
+          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><h3 data-t="home.e3.t">نظافة وتعقيم</h3><p data-t="home.e3.d">عناية صارمة بنظافة الأدوات والمكان.</p></li>
+          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-grid"/></svg></span><h3 data-t="v2.w3.t">رعاية متكاملة</h3><p data-t="v2.w3.d">سبع خدمات لطب وجراحة الأسنان في عيادة واحدة.</p></li>
+          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><h3 data-t="home.e4.t">راحة ومتابعة</h3><p data-t="home.e4.d">إرشادات واضحة بعد العلاج ومتابعة عند الحاجة.</p></li>
+        </ul>
       </div>
     </div>
-    <div class="hero-visual">
-      <figure class="arch arch-xl hero-arch">
-        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=72" width="900" height="1150" fetchpriority="high" data-t-attr="alt:home.heroImg" alt="عيادة أسنان هادئة ومضيئة">
-      </figure>
-      <figure class="hero-round">
-        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=72" width="400" height="400" loading="lazy" data-t-attr="alt:home.heroImg2" alt="أدوات طب الأسنان">
-      </figure>
-      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="ringPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <text direction="ltr" unicode-bidi="embed"><textPath href="#ringPath">CABINET DENTAIRE · DR. YAACOUB · TAMANRASSET ·</textPath></text>
-      </svg>
-      <a class="hero-badge" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener">
-        <span class="hero-badge-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span>
-        <span><span class="hero-badge-label" data-t="home.badge">المواعيد عبر واتساب</span><span class="hero-badge-num" dir="ltr">+213 676 60 36 01</span></span>
-      </a>
-    </div>
-  </div>
-  <div class="container">
-    <ul class="info-strip reveal">
-      <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><div><span class="info-label" data-t="common.addressLabel">العنوان</span><span data-t="common.addressShort">حي سيرسوف، تمنراست</span></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><div><span class="info-label" data-t="common.mobile">الهاتف المحمول · واتساب</span><a href="tel:+213676603601" dir="ltr">+213 676 60 36 01</a></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><div><span class="info-label" data-t="common.landline">الهاتف الثابت</span><a href="tel:+21344841199" dir="ltr">044 84 11 99</a></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><div><span class="info-label" data-t="common.hoursLabel">أوقات الاستقبال</span><span data-t="common.hours">يُرجى التواصل معنا لمعرفة أوقات الاستقبال.</span></div></li>
-    </ul>
   </div>
 </section>
 
-<!-- ═════════ B. TRUST / INTRO ═════════ -->
-<section class="section intro">
-  <div class="container intro-grid">
-    <div class="intro-head">
-      <p class="eyebrow reveal" data-t="home.intro.eyebrow">العيادة</p>
-      <h2 class="h2 reveal" data-t="home.intro.title">عناية سنية <em>هادئة ودقيقة</em> في قلب تمنراست</h2>
-    </div>
-    <div class="intro-body">
-      <p class="lead reveal" data-t="home.intro.text">عيادة متخصصة في طب الأسنان وجراحتها، تستقبل المرضى من مختلف الأعمار. نخصّص الوقت لفهم احتياجاتكم وشرح كل خطوة من خطوات العلاج، لأن الثقة تبدأ من الوضوح.</p>
-      <div class="intro-count reveal"><span class="count-num">07</span><span class="count-label" data-t="home.intro.count">مجالات رعاية</span></div>
-    </div>
-  </div>
-  <div class="container">
-    <ul class="pillars">
-      <li class="pillar reveal"><span class="pillar-num">I</span><h3 data-t="home.p1.t">طب الأسنان</h3><p data-t="home.p1.d">الفحص والوقاية والعلاجات اليومية.</p></li>
-      <li class="pillar reveal"><span class="pillar-num">II</span><h3 data-t="home.p2.t">جراحة الأسنان</h3><p data-t="home.p2.d">القلع الجراحي والتدخلات الفموية.</p></li>
-      <li class="pillar reveal"><span class="pillar-num">III</span><h3 data-t="home.p3.t">التجميل والتعويض</h3><p data-t="home.p3.d">التبييض والتقويم والتركيبات.</p></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ═════════ C. FEATURED SERVICES ═════════ -->
-<section class="section services-index">
+<!-- ═════════ INSIDE THE CLINIC — carousel ═════════ -->
+<section class="section inside">
   <div class="container">
     <div class="section-head split">
       <div>
-        <p class="eyebrow reveal" data-t="home.svc.eyebrow">خدماتنا</p>
-        <h2 class="h2 reveal" data-t="home.svc.title">سبعة مجالات <em>لرعاية ابتسامتك</em></h2>
+        <p class="eyebrow reveal" data-t="about.photos.eyebrow">من داخل العيادة</p>
+        <h2 class="h2 reveal" data-t="about.photos.title">مساحات <em>للهدوء والعناية</em></h2>
       </div>
-      <div class="section-head-aside reveal">
-        <p data-t="home.svc.text">من الوقاية إلى الجراحة، رعاية متكاملة في مكان واحد.</p>
-        <a class="link-arrow" href="services.html"><span data-t="home.svc.all">جميع الخدمات</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="carousel-nav reveal">
+        <button type="button" class="round-btn round-btn-outline" data-car-prev data-t-attr="aria-label:v2.inside.prev" aria-label="الصورة السابقة"><svg class="i i-dir" style="rotate:180deg" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="round-btn round-btn-outline" data-car-next data-t-attr="aria-label:v2.inside.next" aria-label="الصورة التالية"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
     </div>
-    <div class="svc-index">
-      <div class="svc-preview" aria-hidden="true">
-        <figure class="arch svc-preview-frame">
-          <img src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=900&q=72" width="700" height="880" loading="lazy" alt="" data-preview-img>
-        </figure>
-      </div>
-      <ol class="svc-list">
-        <li><a href="services.html#svc1" data-preview="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=900&q=72"><span class="svc-num">01</span><span class="svc-text"><span class="svc-name" data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</span><span class="svc-short" data-t="svc1.short">تعويض الأسنان المفقودة أو المتضررة لاستعادة المضغ وتناسق الابتسامة.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc2" data-preview="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=900&q=72"><span class="svc-num">02</span><span class="svc-text"><span class="svc-name" data-t="svc2.name">إزالة الجير وتنظيف الأسنان</span><span class="svc-short" data-t="svc2.short">إزالة الجير والترسبات للحفاظ على صحة اللثة ونظافة الأسنان.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc3" data-preview="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=900&q=72"><span class="svc-num">03</span><span class="svc-text"><span class="svc-name" data-t="svc3.name">حشو الأسنان</span><span class="svc-short" data-t="svc3.short">علاج التسوس وترميم السن بمادة حشو مناسبة.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc4" data-preview="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=72"><span class="svc-num">04</span><span class="svc-text"><span class="svc-name" data-t="svc4.name">تبييض الأسنان</span><span class="svc-short" data-t="svc4.short">تفتيح لون الأسنان بعد التأكد من ملاءمة العلاج لحالتكم.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc5" data-preview="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=72"><span class="svc-num">05</span><span class="svc-text"><span class="svc-name" data-t="svc5.name">علاج وجراحة الأسنان</span><span class="svc-short" data-t="svc5.short">رعاية شاملة لصحة الفم، من العلاجات اليومية إلى التدخلات الجراحية.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc6" data-preview="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=900&q=72"><span class="svc-num">06</span><span class="svc-text"><span class="svc-name" data-t="svc6.name">قلع الأسنان البسيط والجراحي</span><span class="svc-short" data-t="svc6.short">قلع السن عندما يكون الحل الأنسب، بعناية وهدوء.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-        <li><a href="services.html#svc7" data-preview="https://images.unsplash.com/photo-1468493858157-0da44aaf1d13?auto=format&fit=crop&w=900&q=72"><span class="svc-num">07</span><span class="svc-text"><span class="svc-name" data-t="svc7.name">تقويم الأسنان</span><span class="svc-short" data-t="svc7.short">تصحيح وضعية الأسنان والفكين لابتسامة أكثر انتظاماً.</span></span><svg class="i i-dir svc-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      </ol>
+    <ul class="carousel" data-carousel>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g1" alt="الاستقبال"><figcaption data-t="gal.g1">الاستقبال</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g2" alt="قاعة العلاج"><figcaption data-t="gal.g2">قاعة العلاج</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g4" alt="كرسي العلاج"><figcaption data-t="gal.g4">كرسي العلاج</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g6" alt="استقبال المرضى"><figcaption data-t="gal.g6">استقبال المرضى</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g5" alt="رعاية الأسنان"><figcaption data-t="gal.g5">رعاية الأسنان</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g10" alt="أجواء العيادة"><figcaption data-t="gal.g10">أجواء العيادة</figcaption></figure></li>
+      <li class="car-item"><figure class="frame"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=72" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g7" alt="الفحص"><figcaption data-t="gal.g7">الفحص</figcaption></figure></li>
+    </ul>
+    <div class="inside-foot reveal">
+      <p class="small-note" data-t="common.illustr">صور توضيحية</p>
+      <a class="link-arrow" href="gallery.html"><span data-t="about.photos.link">زيارة المعرض</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</span><i></i><span data-t="svc2.name">إزالة الجير وتنظيف الأسنان</span><i></i><span data-t="svc3.name">حشو الأسنان</span><i></i><span data-t="svc4.name">تبييض الأسنان</span><i></i><span data-t="svc5.name">علاج وجراحة الأسنان</span><i></i><span data-t="svc6.name">قلع الأسنان البسيط والجراحي</span><i></i><span data-t="svc7.name">تقويم الأسنان</span><i></i>
-    <span data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</span><i></i><span data-t="svc2.name">إزالة الجير وتنظيف الأسنان</span><i></i><span data-t="svc3.name">حشو الأسنان</span><i></i><span data-t="svc4.name">تبييض الأسنان</span><i></i><span data-t="svc5.name">علاج وجراحة الأسنان</span><i></i><span data-t="svc6.name">قلع الأسنان البسيط والجراحي</span><i></i><span data-t="svc7.name">تقويم الأسنان</span><i></i>
-  </div>
-</div>
-
-<!-- ═════════ D. DOCTOR PREVIEW ═════════ -->
-<section class="section doctor">
-  <div class="container doctor-grid">
-    <figure class="arch portrait-placeholder reveal">
-      <!-- Replace this placeholder with the doctor's real portrait: <img src="..." alt="الدكتورة يعقوب"> -->
-      <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width=".8" stroke-linecap="round"/><circle cx="20" cy="12.5" r=".8" fill="var(--gold)"/></svg>
-      <figcaption data-t="common.portrait">صورة الدكتورة يعقوب — تُضاف لاحقاً</figcaption>
-    </figure>
-    <div class="doctor-copy">
-      <p class="eyebrow reveal" data-t="home.doc.eyebrow">الطبيبة</p>
-      <h2 class="h2 doctor-name reveal" data-t="brand.name">الدكتورة يعقوب</h2>
-      <p class="doctor-role reveal" data-t="home.doc.role">طب الأسنان وجراحة الأسنان</p>
-      <p class="lead reveal" data-t="home.doc.text">تستقبلكم الدكتورة يعقوب في عيادتها بتمنراست لتقديم رعاية سنية تقوم على الإصغاء والشرح الواضح واحترام راحة كل مريض.</p>
-      <a class="link-arrow reveal" href="about.html"><span data-t="home.doc.more">تعرّفي على العيادة</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ E. CLINIC EXPERIENCE ═════════ -->
-<section class="section experience">
+<!-- ═════════ DOCTOR ═════════ -->
+<section class="section doctor2">
   <div class="container">
-    <div class="section-head center">
-      <p class="eyebrow reveal" data-t="home.exp.eyebrow">تجربة المريض</p>
-      <h2 class="h2 reveal" data-t="home.exp.title">من الاستقبال إلى المتابعة، <em>كل تفصيل مدروس</em></h2>
+    <div class="doc-card reveal">
+      <figure class="arch portrait-placeholder">
+        <!-- Replace this placeholder with the doctor's real portrait: <img src="..." alt="الدكتورة يعقوب"> -->
+        <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="var(--gold)" stroke-width=".8" stroke-linecap="round"/><circle cx="20" cy="12.5" r=".8" fill="var(--gold)"/></svg>
+        <figcaption data-t="common.portrait">صورة الدكتورة يعقوب — تُضاف لاحقاً</figcaption>
+      </figure>
+      <div class="doctor-copy">
+        <p class="eyebrow" data-t="home.doc.eyebrow">الطبيبة</p>
+        <h2 class="h2 doctor-name" data-t="brand.name">الدكتورة يعقوب</h2>
+        <p class="doctor-role" data-t="home.doc.role">طب الأسنان وجراحة الأسنان</p>
+        <p class="lead" data-t="home.doc.text">تستقبلكم الدكتورة يعقوب في عيادتها بتمنراست لتقديم رعاية سنية تقوم على الإصغاء والشرح الواضح واحترام راحة كل مريض.</p>
+        <div class="doc-actions">
+          <a class="btn btn-primary" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></a>
+          <a class="link-arrow" href="about.html"><span data-t="home.doc.more">تعرّفي على العيادة</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
     </div>
-    <ol class="exp-grid">
-      <li class="exp-card reveal"><figure class="exp-img"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=72" width="600" height="760" loading="lazy" data-t-attr="alt:home.e1.t" alt="استقبال هادئ"></figure><span class="exp-num">01</span><h3 data-t="home.e1.t">استقبال هادئ</h3><p data-t="home.e1.d">مساحة مريحة تخفّف من رهبة زيارة طبيب الأسنان.</p></li>
-      <li class="exp-card reveal"><figure class="exp-img"><img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=800&q=72" width="600" height="760" loading="lazy" data-t-attr="alt:home.e2.t" alt="إصغاء وشرح"></figure><span class="exp-num">02</span><h3 data-t="home.e2.t">إصغاء وشرح</h3><p data-t="home.e2.d">نشرح التشخيص والخيارات المتاحة قبل أي علاج.</p></li>
-      <li class="exp-card reveal"><figure class="exp-img"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=72" width="600" height="760" loading="lazy" data-t-attr="alt:home.e3.t" alt="نظافة وتعقيم"></figure><span class="exp-num">03</span><h3 data-t="home.e3.t">نظافة وتعقيم</h3><p data-t="home.e3.d">عناية صارمة بنظافة الأدوات والمكان.</p></li>
-      <li class="exp-card reveal"><figure class="exp-img"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=72" width="600" height="760" loading="lazy" data-t-attr="alt:home.e4.t" alt="راحة ومتابعة"></figure><span class="exp-num">04</span><h3 data-t="home.e4.t">راحة ومتابعة</h3><p data-t="home.e4.d">إرشادات واضحة بعد العلاج ومتابعة عند الحاجة.</p></li>
-    </ol>
   </div>
 </section>
 
-<!-- ═════════ G. TESTIMONIALS (structure only — no invented reviews) ═════════ -->
+<!-- ═════════ TESTIMONIALS (structure only — no invented reviews) ═════════ -->
 
 <section class="section testimonials" data-testimonials>
   <div class="container testimonials-inner">
     <p class="eyebrow center reveal" data-t="home.t.eyebrow">آراء المرضى</p>
     <h2 class="h2 center reveal" data-t="home.t.title">بكلمات <em>مرضانا</em></h2>
-    <!-- To add a real testimonial (with the patient's consent), duplicate a <blockquote class="testimonial"> inside .testimonial-list:
-         <blockquote class="testimonial"><p>…</p><footer>— Name</footer></blockquote> -->
+    <!-- Add real testimonials (with consent) as <blockquote class="testimonial"><p>…</p><footer>— Name</footer></blockquote> -->
     <div class="testimonial-list">
       <div class="testimonial-empty reveal">
         <span class="quote-mark" aria-hidden="true">“</span>
@@ -245,18 +343,35 @@
 </section>
 
 
-<!-- ═════════ F. APPOINTMENT CTA ═════════ -->
-<section class="cta-band">
-  <div class="container cta-grid">
-    <div>
-      <p class="eyebrow eyebrow-light reveal" data-t="cta.band.eyebrow">المواعيد</p>
-      <h2 class="h2 reveal" data-t="cta.band.title">خذي الخطوة الأولى <em>نحو ابتسامة مطمئنة</em></h2>
-      <p class="cta-text reveal" data-t="cta.band.text">راسلينا عبر واتساب أو اتصلي بالعيادة لتحديد موعدك.</p>
-    </div>
-    <div class="cta-actions reveal">
-      <a class="btn btn-gold" href="https://wa.me/213676603601?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B9%D9%82%D9%88%D8%A8." data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.whatsapp">تواصلي عبر واتساب</span></a>
-      <a class="btn btn-outline-light" href="tel:+213676603601"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">+213 676 60 36 01</span></a>
-      <a class="btn btn-outline-light" href="tel:+21344841199"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">044 84 11 99</span></a>
+<!-- ═════════ BOOKING CTA with inline form ═════════ -->
+<section class="book2">
+  <div class="container">
+    <div class="book-card reveal">
+      <div class="book-copy">
+        <h2 class="h2" data-t="v2.book.title">جاهزة للعناية <em>بابتسامتك؟</em></h2>
+        <p data-t="v2.book.text">اتركي معلوماتك وسيُفتح واتساب برسالة جاهزة لحجز موعدك.</p>
+      </div>
+      <form class="book-form" data-book-form novalidate>
+        <label class="visually-hidden" for="b-name" data-t="form.name">الاسم الكامل</label>
+        <input id="b-name" name="name" type="text" autocomplete="name" required data-t-attr="placeholder:form.name" placeholder="الاسم الكامل">
+        <label class="visually-hidden" for="b-phone" data-t="form.phone">رقم الهاتف</label>
+        <input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required data-t-attr="placeholder:form.phone" placeholder="رقم الهاتف">
+        <label class="visually-hidden" for="b-service" data-t="v2.service">الخدمة المطلوبة</label>
+        <select id="b-service" name="service">
+          <option value="" data-t="v2.service">الخدمة المطلوبة</option>
+          <option value="svc1" data-t="svc1.name">التركيبات السنية الثابتة والمتحركة</option>
+          <option value="svc2" data-t="svc2.name">إزالة الجير وتنظيف الأسنان</option>
+          <option value="svc3" data-t="svc3.name">حشو الأسنان</option>
+          <option value="svc4" data-t="svc4.name">تبييض الأسنان</option>
+          <option value="svc5" data-t="svc5.name">علاج وجراحة الأسنان</option>
+          <option value="svc6" data-t="svc6.name">قلع الأسنان البسيط والجراحي</option>
+          <option value="svc7" data-t="svc7.name">تقويم الأسنان</option>
+          <option value="other" data-t="v2.bar.other">استشارة عامة</option>
+        </select>
+        <button class="btn btn-gold" type="submit"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">احجزي موعدك</span></button>
+        <p class="book-status" role="status" data-book-status></p>
+      </form>
+      <svg class="book-deco" viewBox="0 0 40 48" aria-hidden="true"><path d="M5 46V20a15 15 0 0 1 30 0v26" fill="none" stroke="currentColor" stroke-width=".6"/><path d="M13 27.5q7 6.5 14 0" fill="none" stroke="currentColor" stroke-width=".6" stroke-linecap="round"/></svg>
     </div>
   </div>
 </section>
@@ -332,6 +447,20 @@
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
   <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+  <symbol id="i-svc1" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M12.5 19.5c7.5 2.4 15.5 2.4 23 0"/><path d="M18 9.4v4M30 9.4v4"/></g></symbol>
+  <symbol id="i-svc2" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M40 3.5v6M37 6.5h6"/><path d="M5 31v4M3 33h4"/></g></symbol>
+  <symbol id="i-svc3" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><circle cx="24" cy="18.5" r="3.6"/></g></symbol>
+  <symbol id="i-svc4" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="m40.5 3.5 1.1 3 3 1.1-3 1.1-1.1 3-1.1-3-3-1.1 3-1.1z"/><path d="m6.5 31 .7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></g></symbol>
+  <symbol id="i-svc5" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><circle cx="37" cy="36" r="7" fill="var(--icon-bg, #fff)"/><path d="M37 32.5v7M33.5 36h7"/></g></symbol>
+  <symbol id="i-svc6" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M43 30V14m-3.5 3.5L43 14l3.5 3.5"/></g></symbol>
+  <symbol id="i-svc7" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><rect x="19" y="14.5" width="10" height="7" rx="1.6"/><path d="M8.5 18h10.5M29 18h10.5"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11h32v20H22l-8 7v-7H8z"/><path d="M15 19h18M15 24h11"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 9 10.5v11C9 31 15.5 38.6 24 43c8.5-4.4 15-12 15-21.5v-11Z"/><path d="m17 24 5 5 9-10"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40S8 30.5 8 19a8.5 8.5 0 0 1 16-4 8.5 8.5 0 0 1 16 4c0 11.5-16 21-16 21Z"/></g></symbol>
+  <symbol id="i-grid" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="3"/><rect x="27" y="8" width="13" height="13" rx="3"/><rect x="8" y="27" width="13" height="13" rx="3"/><rect x="27" y="27" width="13" height="13" rx="3"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22 24 9l16 13"/><path d="M12 19v19h24V19"/><path d="M20 38V28h8v10"/></g></symbol>
+  <symbol id="i-image" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="34" height="30" rx="4"/><circle cx="17" cy="19" r="3.5"/><path d="m7 33 10-9 8 7 6-5 10 8"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="11" width="34" height="26" rx="4"/><path d="m8 13 16 12 16-12"/></g></symbol>
 </svg>
 <script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>

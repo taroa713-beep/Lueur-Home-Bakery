@@ -114,6 +114,21 @@ Each `▸` = a container. Values are desktop; set mobile overrides in Responsive
 7. **Testimonials** ▸ heading ▸ dashed-border container with the placeholder text. **Keep it hidden** (Advanced › Responsive › hide on all devices) until real testimonials arrive with the patients' consent. Then use the Testimonial or Testimonial Carousel widget
 8. **CTA band** ▸ Forest background, 2 decorative arch outlines (absolute containers with a border) ▸ Grid 2 cols: heading + text | 3 Buttons (WhatsApp gold · tel mobile · tel landline)
 
+
+### Home — V2 layout (rounded glass hero, current version)
+The home page now uses the rounded "glass" layout. Native recipe:
+1. **Hero card** ▸ Grid container (3 cols: 76px / 1fr / 1fr, 3 rows), border radius 40px, background image (clinic) + Background Overlay (gradient Forest Deep 86% → 10%, angle 90° LTR / 270° RTL), min-height 760px.
+   - Row 1, full width: **booking bar**, a container with a pill radius, white at 88%, CSS filter backdrop blur (Pro: Custom CSS `backdrop-filter: blur(18px)`). Inside: Icon Box "Location: Tamanrasset" · **WPForms** single-line form (Service dropdown + submit), or a Button "احجزي موعدك" → WhatsApp · Icon Box "Opening hours".
+   - Col 1: **icon rail**, a vertical container with a pill radius, transparent white, 5 Icon widgets (home, services, gallery, contact, WhatsApp) with links.
+   - Cols 2–3: eyebrow · H1 · alternate line · lead · 2 Buttons (ivory + glass outline).
+   - Row 3: **care card** (ivory container, 28px radius: H3, Text, Counter "07", 3 small round Images, round arrow Button) and **clinic card** (translucent white 14% + blur: title, Icon List address/phones, 3 Icon widgets WhatsApp / call / map).
+2. **Service cards**: Grid 4 cols, 8 cards (7 services + 1 green WhatsApp card). Each card = container (white, radius 28px, 1px border, hover translateY −6px via Motion Effects / hover transform): Icon (custom SVG tooth icons from `src/partials/footer.html`, upload as SVG icons) · number · H3 · Text · link.
+3. **Why us**: one rounded white container, Grid 280px / 1fr: brand block (sage gradient) | H3 + Grid 4 cols of Icon Box.
+4. **Inside the clinic**: Image Carousel widget (3 slides visible, arrows, radius 28px), or Media Carousel (Pro).
+5. **Doctor card**: rounded container with a gradient, portrait placeholder | text + Buttons.
+6. **Booking card**: Forest gradient container, radius 40px | **WPForms** (Name, Phone, Service dropdown, submit) styled as pill inputs. Its confirmation can redirect to WhatsApp, or simply notify the clinic by email.
+Header V2: the header container gets a pill radius, white at 84% + blur, a shadow, and sits 14px from the top (sticky).
+
 ### About
 Page hero (breadcrumb Text · eyebrow · H1 · lead | arch Image) → Clinic two-column → Doctor (Sage Mist background, portrait placeholder; **no invented bio**) → Philosophy (Forest background, 3 arch-shaped bordered containers) → Approach (4 steps grid) → Comfort & hygiene (two-column + Icon List with check icons) → 3-photo row + link to Gallery → CTA band.
 
