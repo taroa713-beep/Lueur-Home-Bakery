@@ -343,6 +343,28 @@
     if (nextB) nextB.addEventListener('click', function () { step(1); });
   }
 
+
+  /* ---------------- Hero background slideshow ---------------- */
+  var slides = document.querySelectorAll('[data-hero-slides] .hero-bg');
+  var dots = document.querySelectorAll('[data-hero-dots] button');
+  if (slides.length > 1) {
+    var cur = 0, timer2 = null;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(n) {
+      cur = (n + slides.length) % slides.length;
+      slides.forEach(function (im, i) { im.classList.toggle('is-active', i === cur); });
+      dots.forEach(function (d, i) { d.setAttribute('aria-current', String(i === cur)); });
+    }
+    function labelDots() { dots.forEach(function (d, i) { d.setAttribute('aria-label', strip(t('v2.slide')) + ' ' + (i + 1)); }); }
+    labelDots();
+    document.querySelectorAll('[data-lang-btn]').forEach(function (b) { b.addEventListener('click', labelDots); });
+    function start() { if (!still && !timer2) timer2 = setInterval(function () { go(cur + 1); }, 6500); }
+    function stop() { clearInterval(timer2); timer2 = null; }
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { stop(); go(i); start(); }); });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+    start();
+  }
+
   /* ---------------- Google Maps embed (if configured) ---------------- */
   var map = document.querySelector('[data-map-embed]');
   if (map && map.getAttribute('data-src')) {

@@ -308,4 +308,6 @@ export const T = {
   'v2.book.title': ['جاهزة للعناية <em>بابتسامتك؟</em>', 'Envie de prendre soin <em>de votre sourire ?</em>', 'Ready to care <em>for your smile?</em>'],
   'v2.book.text': ['اتركي معلوماتك وسيُفتح واتساب برسالة جاهزة لحجز موعدك.', 'Laissez vos coordonnées : WhatsApp s’ouvrira avec un message prêt pour votre rendez-vous.', 'Leave your details and WhatsApp will open with a message ready to book your appointment.'],
   'v2.service': ['الخدمة المطلوبة', 'Soin souhaité', 'Requested service'],
+  'v2.slides': ['صور العيادة', 'Images du cabinet', 'Clinic images'],
+  'v2.slide': ['الصورة', 'Image', 'Image'],
 };
