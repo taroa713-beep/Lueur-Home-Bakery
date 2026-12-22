@@ -920,18 +920,47 @@ html[dir="rtl"] .book-form select { background-position: left 1.2rem center; }
 @media (max-width: 1360px) { .header-inner .brand-tag { display: none; } }
 
 /* ---------- Animated hero background (slideshow + Ken Burns + drifting light) ---------- */
-.hero-slides { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: var(--forest-deep); }
-.hero-slides .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.12); transition: opacity 1.8s ease-in-out; animation: kenburns 16s ease-in-out infinite alternate; will-change: transform, opacity; }
-.hero-slides .hero-bg.is-active { opacity: 1; }
-.hero-slides .hero-bg:nth-child(1) { transform-origin: 30% 40%; }
-.hero-slides .hero-bg:nth-child(2) { transform-origin: 70% 30%; animation-delay: -5s; }
-.hero-slides .hero-bg:nth-child(3) { transform-origin: 50% 70%; animation-delay: -10s; }
+.hero-slides { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: #03172F; }
+.hero-slide { position: absolute; inset: 0; visibility: hidden; z-index: 0; will-change: clip-path, transform, filter, opacity; }
+.hero-slide.is-active { visibility: visible; z-index: 2; }
+.hero-slide.is-prev { visibility: visible; z-index: 1; animation: fxOut 1.6s cubic-bezier(.7, 0, .3, 1) forwards; }
+.hero-slides .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: none; transition: none; animation: kenburns 14s ease-in-out infinite alternate; }
+.hero-slide:nth-child(2) .hero-bg { transform-origin: 70% 30%; animation-delay: -4s; }
+.hero-slide:nth-child(3) .hero-bg { transform-origin: 40% 70%; animation-delay: -8s; }
+.hero-slide:nth-child(4) .hero-bg { transform-origin: 20% 40%; animation-delay: -11s; }
 @keyframes kenburns { 0% { transform: scale(1.02) translate3d(0, 0, 0); } 100% { transform: scale(1.16) translate3d(-2%, -1.5%, 0); } }
+/* old slide recedes into depth */
+@keyframes fxOut { 0% { transform: scale(1); filter: brightness(1); } 100% { transform: scale(.9); filter: brightness(.35) blur(3px); } }
+/* 1 — iris: circle opens from the centre */
+.hero-slide.fx-iris { animation: fxIris 1.5s cubic-bezier(.77, 0, .18, 1) both; }
+@keyframes fxIris { 0% { clip-path: circle(0% at 50% 50%); } 100% { clip-path: circle(75% at 50% 50%); } }
+/* 2 — diagonal wipe */
+.hero-slide.fx-wipe { animation: fxWipe 1.4s cubic-bezier(.77, 0, .18, 1) both; }
+@keyframes fxWipe { 0% { clip-path: polygon(0 0, 0 0, -30% 100%, -30% 100%); } 100% { clip-path: polygon(0 0, 130% 0, 100% 100%, -30% 100%); } }
+/* 3 — curtain: splits open from the middle */
+.hero-slide.fx-curtain { animation: fxCurtain 1.5s cubic-bezier(.77, 0, .18, 1) both; }
+@keyframes fxCurtain { 0% { clip-path: inset(0 50% 0 50%); } 100% { clip-path: inset(0 0 0 0); } }
+/* 4 — zoom-through with blur */
+.hero-slide.fx-zoom { animation: fxZoom 1.6s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes fxZoom { 0% { opacity: 0; transform: scale(1.45); filter: blur(18px) brightness(1.6); } 60% { opacity: 1; } 100% { opacity: 1; transform: scale(1); filter: blur(0) brightness(1); } }
+/* light beam that crosses the image at each change */
+.hero-sweep { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(158, 197, 236, .0) 40%, rgba(255, 255, 255, .55) 50%, rgba(56, 182, 255, .25) 55%, transparent 65%); background-size: 250% 100%; }
+.hero-sweep.is-on { animation: sweep 1.5s cubic-bezier(.6, 0, .3, 1) both; }
+@keyframes sweep { 0% { opacity: 0; background-position: 120% 0; } 20% { opacity: 1; } 100% { opacity: 0; background-position: -60% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide, .hero-slide.is-prev, .hero-slides .hero-bg, .hero-sweep.is-on { animation: none !important; }
+}
 .hero-glow { position: absolute; inset: -20%; z-index: -1; pointer-events: none; mix-blend-mode: screen; opacity: .55;
   background: radial-gradient(35% 30% at 30% 35%, rgba(56, 182, 255, .45), transparent 70%), radial-gradient(30% 25% at 75% 70%, rgba(158, 197, 236, .35), transparent 70%);
   animation: glowdrift 18s ease-in-out infinite alternate; }
 @keyframes glowdrift { 0% { transform: translate3d(-6%, -4%, 0) rotate(0deg); } 100% { transform: translate3d(6%, 5%, 0) rotate(8deg); } }
 .hero-dots { position: absolute; z-index: 2; inset-inline-end: 28px; top: 50%; transform: translateY(-50%); display: grid; gap: .6rem; }
 .hero-dots button { width: 12px; height: 12px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .8); background: transparent; transition: height .4s var(--ease), background .3s; }
-.hero-dots button[aria-current="true"] { height: 30px; background: var(--gold); border-color: var(--gold); }
-@media (max-width: 900px) { .hero-dots { top: auto; bottom: auto; inset-inline-end: 18px; top: 22px; transform: none; grid-auto-flow: column; } .hero-dots button[aria-current="true"] { height: 12px; width: 30px; } }
+.hero-dots button { position: relative; overflow: hidden; }
+.hero-dots button[aria-current="true"] { height: 34px; background: rgba(255, 255, 255, .25); border-color: #fff; }
+.hero-dots button[aria-current="true"]::after { content: ""; position: absolute; inset: 0; background: var(--gold); transform-origin: top; animation: dotfill var(--slide-ms, 6500ms) linear both; }
+.hero-dots.is-paused button::after { animation-play-state: paused; }
+@keyframes dotfill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@media (max-width: 900px) { .hero-dots { top: auto; bottom: auto; inset-inline-end: 18px; top: 22px; transform: none; grid-auto-flow: column; } .hero-dots button[aria-current="true"] { height: 12px; width: 34px; } .hero-dots button[aria-current="true"]::after { transform-origin: left; animation-name: dotfillX; } }
+@keyframes dotfillX { from { transform: scaleX(0); } to { transform: scaleX(1); } }

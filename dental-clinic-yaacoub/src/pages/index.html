@@ -4,12 +4,14 @@
   <div class="container">
     <div class="hero-card">
       <div class="hero-slides" aria-hidden="true" data-hero-slides>
-        <img class="hero-bg is-active" src="{{img:hero:2000}}" width="1600" height="1000" fetchpriority="high" alt="">
-        <img class="hero-bg" src="{{img:heroSlide2:2000}}" width="1600" height="1000" loading="lazy" alt="">
-        <img class="hero-bg" src="{{img:heroSlide3:2000}}" width="1600" height="1000" loading="lazy" alt="">
+        <div class="hero-slide is-active"><img class="hero-bg" src="{{img:hero:2000}}" width="1600" height="1000" fetchpriority="high" alt=""></div>
+        <div class="hero-slide"><img class="hero-bg" src="{{img:heroSlide2:2000}}" width="1600" height="1000" loading="lazy" alt=""></div>
+        <div class="hero-slide"><img class="hero-bg" src="{{img:heroSlide3:2000}}" width="1600" height="1000" loading="lazy" alt=""></div>
+        <div class="hero-slide"><img class="hero-bg" src="{{img:heroSlide4:2000}}" width="1600" height="1000" loading="lazy" alt=""></div>
+        <span class="hero-sweep" data-hero-sweep></span>
       </div>
       <span class="hero-glow" aria-hidden="true"></span>
-      <div class="hero-dots" data-hero-dots role="group" data-t-attr="aria-label:v2.slides"><button type="button" aria-current="true"></button><button type="button"></button><button type="button"></button></div>
+      <div class="hero-dots" data-hero-dots role="group" data-t-attr="aria-label:v2.slides"><button type="button" aria-current="true"></button><button type="button"></button><button type="button"></button><button type="button"></button></div>
       <span class="hero-shade" aria-hidden="true"></span>
 
       <!-- Booking bar (glass) -->
