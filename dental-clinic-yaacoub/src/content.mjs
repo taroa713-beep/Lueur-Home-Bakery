@@ -234,7 +234,7 @@ export const T = {
   'gal.open': ['تكبير الصورة: ', 'Agrandir l’image : ', 'Enlarge image: '],
   'gal.g1': ['الاستقبال', 'L’accueil', 'Reception'],
   'gal.g2': ['قاعة العلاج', 'Salle de soins', 'Treatment room'],
-  'gal.g3': ['أدوات طب الأسنان', 'Instruments dentaires', 'Dental instruments'],
+  'gal.g3': ['النظافة والتعقيم', 'Hygiène et stérilisation', 'Hygiene and sterilisation'],
   'gal.g4': ['كرسي العلاج', 'Fauteuil dentaire', 'Dental chair'],
   'gal.g5': ['رعاية الأسنان', 'Soins dentaires', 'Dental care'],
   'gal.g6': ['استقبال المرضى', 'L’accueil des patients', 'Welcoming patients'],
@@ -310,4 +310,6 @@ export const T = {
   'v2.service': ['الخدمة المطلوبة', 'Soin souhaité', 'Requested service'],
   'v2.slides': ['صور العيادة', 'Images du cabinet', 'Clinic images'],
   'v2.slide': ['الصورة', 'Image', 'Image'],
+  'v2.word1': ['ابتسامة', 'SOURIRE', 'SMILE'],
+  'v2.word2': ['عناية', 'SOINS', 'CARE'],
 };

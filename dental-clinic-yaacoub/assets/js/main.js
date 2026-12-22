@@ -384,6 +384,52 @@
     start();
   }
 
+  /* ---------------- Fanned 3D service cards ---------------- */
+  var fan = document.querySelector('[data-fan]');
+  if (fan) {
+    var fcards = Array.prototype.slice.call(fan.querySelectorAll('[data-fan-card]'));
+    var fcur = 0, fN = fcards.length, fcount = fan.querySelector('[data-fan-cur]');
+    function fanLayout() {
+      var rtl = document.documentElement.dir === 'rtl' ? -1 : 1;
+      var narrow = window.innerWidth < 700;
+      var stepX = narrow ? 48 : 64, rot = narrow ? 7 : 9;
+      fcards.forEach(function (c, i) {
+        var d = i - fcur;
+        if (d > fN / 2) d -= fN; if (d < -fN / 2) d += fN;
+        var a = Math.abs(d);
+        var x = d * stepX * rtl, y = a * a * 3.2, r = d * rot * rtl, sc = 1 - a * .09;
+        c.style.transform = 'translate3d(' + x + '%,' + y + '%,0) rotate(' + r + 'deg) scale(' + sc + ')';
+        c.style.zIndex = String(20 - a);
+        c.style.opacity = a > (narrow ? 1 : 2) ? '0' : '1';
+        c.style.pointerEvents = a > (narrow ? 1 : 2) ? 'none' : '';
+        c.classList.toggle('is-center', d === 0);
+        c.setAttribute('tabindex', d === 0 ? '0' : '-1');
+        c.setAttribute('aria-hidden', d === 0 ? 'false' : 'true');
+      });
+      if (fcount) fcount.textContent = String(fcur + 1);
+    }
+    function fanGo(n) { fcur = (n + fN) % fN; fanLayout(); }
+    fcards.forEach(function (c, i) {
+      c.addEventListener('click', function (e) { if (i !== fcur) { e.preventDefault(); fanGo(i); } });
+    });
+    fan.querySelector('[data-fan-prev]').addEventListener('click', function () { fanGo(fcur - 1); });
+    fan.querySelector('[data-fan-next]').addEventListener('click', function () { fanGo(fcur + 1); });
+    var stage = fan.querySelector('[data-fan-stage]'), fx0 = null;
+    stage.addEventListener('pointerdown', function (e) { fx0 = e.clientX; });
+    stage.addEventListener('pointerup', function (e) {
+      if (fx0 === null) return; var dx = e.clientX - fx0; fx0 = null;
+      if (Math.abs(dx) > 40) { var rtl = document.documentElement.dir === 'rtl'; fanGo(fcur + ((dx < 0) !== rtl ? 1 : -1)); }
+    });
+    fan.addEventListener('keydown', function (e) {
+      var rtl = document.documentElement.dir === 'rtl';
+      if (e.key === 'ArrowRight') fanGo(fcur + (rtl ? -1 : 1));
+      if (e.key === 'ArrowLeft') fanGo(fcur + (rtl ? 1 : -1));
+    });
+    window.addEventListener('resize', fanLayout);
+    document.querySelectorAll('[data-lang-btn]').forEach(function (b) { b.addEventListener('click', function () { setTimeout(fanLayout, 0); }); });
+    fanGo(Math.floor(fN / 2));
+  }
+
   /* ---------------- Google Maps embed (if configured) ---------------- */
   var map = document.querySelector('[data-map-embed]');
   if (map && map.getAttribute('data-src')) {
