@@ -964,3 +964,73 @@ html[dir="rtl"] .book-form select { background-position: left 1.2rem center; }
 @keyframes dotfill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 @media (max-width: 900px) { .hero-dots { top: auto; bottom: auto; inset-inline-end: 18px; top: 22px; transform: none; grid-auto-flow: column; } .hero-dots button[aria-current="true"] { height: 12px; width: 34px; } .hero-dots button[aria-current="true"]::after { transform-origin: left; animation-name: dotfillX; } }
 @keyframes dotfillX { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* =================== BLUE × WHITE LAYER =================== */
+:root {
+  --blue-grad: linear-gradient(135deg, #0B4A8B 0%, #1565C0 50%, #2FA4F5 100%);
+  --blue-grad-soft: linear-gradient(135deg, #EAF4FF 0%, #FFFFFF 100%);
+  --blue-shadow: 0 24px 50px -28px rgba(21, 101, 192, .45);
+}
+body { background: radial-gradient(1000px 600px at 90% -5%, rgba(56, 182, 255, .16), transparent 70%), radial-gradient(900px 700px at -5% 45%, rgba(158, 197, 236, .22), transparent 70%), radial-gradient(800px 600px at 100% 90%, rgba(56, 182, 255, .10), transparent 70%), #FFFFFF; }
+/* sections alternate white and pale blue */
+main > section.svc2, main > section.inside, main > section.testimonials,
+main > section.care, main > section.photos, main > section:nth-of-type(odd).section:not(.doctor2):not(.svc2):not(.inside):not(.testimonials) {
+  background: linear-gradient(180deg, rgba(234, 244, 255, 0) 0%, rgba(234, 244, 255, .85) 30%, rgba(234, 244, 255, .85) 70%, rgba(234, 244, 255, 0) 100%);
+}
+/* headings: accent words in a blue gradient */
+.h1 em, .h2 em, .hero-title em, .section-head .h2 em, .page-hero .h1 em {
+  background: linear-gradient(90deg, #1565C0, #38B6FF); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: normal;
+}
+.eyebrow { color: #1E88E5; }
+/* buttons: blue gradient with white text / white with blue text */
+.btn-primary, .btn:not(.btn-ghost):not(.btn-gold):not(.btn-light):not(.btn-glass):not(.btn-outline-light) {
+  --bd: transparent; --fg: #fff; --hover: #062E5C; background: var(--blue-grad); box-shadow: 0 14px 30px -14px rgba(21, 101, 192, .7);
+}
+.btn-gold { --bg: #FFFFFF; --bd: #FFFFFF; --fg: #0B4A8B; --hover: #EAF4FF; box-shadow: 0 14px 30px -16px rgba(6, 46, 92, .5); }
+.btn-ghost { --bg: #FFFFFF; --fg: #1565C0; --bd: rgba(21, 101, 192, .3); --hover: #EAF4FF; }
+.header-cta { background: var(--blue-grad) !important; color: #fff !important; border-color: transparent !important; }
+/* cards: white, thin blue edge, blue glow */
+.svc-card, .why-card, .faq-item, .form-card, .testimonial-empty, .care-card, .clinic-card { border-color: rgba(56, 182, 255, .22); box-shadow: var(--blue-shadow); }
+.svc-card { background: linear-gradient(180deg, #FFFFFF 0%, #F5FAFF 100%); }
+.svc-card::before { content: ""; position: absolute; inset-inline: 1.75rem; top: 0; height: 3px; border-radius: 0 0 4px 4px; background: var(--blue-grad); transform: scaleX(.25); transform-origin: center; transition: transform .5s var(--ease); }
+.svc-card:hover::before { transform: scaleX(1); }
+.svc-icon, .why-icon { background: linear-gradient(135deg, #EAF4FF, #D6E8FA); color: #1565C0; box-shadow: inset 0 0 0 1px rgba(56, 182, 255, .25); }
+.svc-card:hover .svc-icon { background: var(--blue-grad); color: #fff; }
+.svc-card-cta { background: var(--blue-grad); border-color: transparent; }
+.svc-card-cta::before { background: #fff; }
+.svc-card-cta .svc-icon { background: #fff; color: #1565C0; box-shadow: none; }
+.svc-card-num { color: #38B6FF; }
+.doc-card, .page-hero-grid, .page-hero-compact .container > * { background: linear-gradient(135deg, #FFFFFF 0%, #EAF4FF 100%); }
+.why-mark, .why-brand { background: var(--blue-grad); color: #fff; }
+.why-brand .brand-name, .why-brand .brand-tag { color: #fff; }
+/* images: soft blue-white grade so every photo shares the palette */
+.frame, .svc-img, .page-hero-img, .g-item, .car-item .frame { position: relative; }
+.frame::after, .svc-img::after, .page-hero-img::after, .g-item::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(160deg, rgba(56, 182, 255, .16) 0%, rgba(255, 255, 255, 0) 45%, rgba(11, 74, 139, .22) 100%);
+  mix-blend-mode: multiply;
+}
+.frame img, .svc-img img, .g-item img, .page-hero-img img { filter: saturate(.88) contrast(1.02); }
+.car-item figcaption { background: rgba(255, 255, 255, .92); color: #0B4A8B; }
+/* booking card + CTA band: blue to bright blue with white */
+.book-card, .cta-band, .wa-card { background: radial-gradient(500px 260px at 100% 0%, rgba(255, 255, 255, .22), transparent 70%), var(--blue-grad); }
+.book-form input, .book-form select { background: #fff; border-color: rgba(255, 255, 255, .6); color: #0B4A8B; }
+/* footer: white-to-blue wave feel */
+.site-footer { background: radial-gradient(700px 300px at 85% 0%, rgba(56, 182, 255, .35), transparent 70%), linear-gradient(180deg, #0B4A8B 0%, #062E5C 100%); color: rgba(255, 255, 255, .8); }
+.footer-title, .credit a { color: #9ED8FF; }
+.footer-social a:hover { background: #fff; color: #0B4A8B; border-color: #fff; }
+/* header + nav accents */
+.site-header .header-inner { background: rgba(255, 255, 255, .88); box-shadow: 0 10px 30px -18px rgba(21, 101, 192, .45); border: 1px solid rgba(56, 182, 255, .18); }
+.main-nav a[aria-current="page"], .main-nav a.is-active { color: #1565C0; }
+.lang-switch button[aria-pressed="true"], .lang-btn.is-active { background: var(--blue-grad); color: #fff; }
+::selection { background: #38B6FF; color: #fff; }
+
+
+/* cooler silver-blue tone for pale sections */
+main > section.svc2, main > section.inside, main > section.testimonials, main > section.care, main > section.photos {
+  background: linear-gradient(180deg, rgba(232, 239, 248, 0) 0%, #E8EFF8 22%, #EEF3FA 78%, rgba(238, 243, 250, 0) 100%);
+}
+/* keep the dark-blue bands dark (their text is white) */
+main > section.journey, main > section.philosophy { background: radial-gradient(600px 300px at 100% 0%, rgba(56, 182, 255, .28), transparent 70%), var(--blue-grad) !important; color: #fff; }
+main > section.journey .h2 em, main > section.philosophy .h2 em { background: none; -webkit-background-clip: initial; background-clip: initial; color: #9ED8FF; }
+main > section.journey .eyebrow, main > section.philosophy .eyebrow { color: #CFEAFF; }
