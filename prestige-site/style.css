@@ -1,7 +1,8 @@
 /* Hallmark · shape: menu-led single page · genre: editorial · theme: custom · job: book · idea: "Order a hot plate from the center of Tamanrasset by one call" · vibe: "warm night, red lacquer, plates under light"
- * paper: oklch(16% 0.012 20) · accent: oklch(55% 0.2 25) · display: El Messiri · body: Tajawal · hero: headline and call beside the fish platter · nav: logo, three links, call · footer: logo mast with credit · imagery: photographs · signature: the restaurant's own fish platter set large in the hero
+ * paper: oklch(16% 0.012 20) · accent: oklch(55% 0.2 25) · display: El Messiri · body: Tajawal · hero: headline and call beside the fish platter · nav: logo, three links, call · footer: logo mast with credit · imagery: the restaurant's own photographs · signature: their couscous set large in the hero, slowly pushing in
  * axes: dark/serif-arabic/red · posture: split · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H3 E3 S3 R2 V3 · weakest: R, photos are phone screenshots so they sit in framed slots the owner's originals replace */
+/* Hallmark · waive 11: the owner asked for more motion, so dish photos push in on hover */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -37,9 +38,10 @@ a { color: inherit; }
 
 .menu { padding-block: var(--section-gap); }
 .menu h2, .find h2 { font-size: var(--text-section); margin-bottom: var(--space-2xl); }
-.dishes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
-.dish figure { margin: 0 0 var(--space-lg); aspect-ratio: 1; border-radius: var(--radius-card); overflow: hidden; }
-.dish img { width: 100%; height: 100%; object-fit: cover; }
+.dishes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
+.dish figure { margin: 0 0 var(--space-md); aspect-ratio: 4 / 5; border-radius: var(--radius-card); overflow: hidden; }
+.dish img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-long) var(--ease-out); }
+.dish:hover img { transform: scale(1.06); }
 .dish h3 { font-size: var(--text-title); }
 .dish p { margin: var(--space-xs) 0 0; color: var(--color-muted); }
 
@@ -47,8 +49,11 @@ a { color: inherit; }
 .delivery h2 { color: var(--color-accent-ink); font-size: var(--text-display); }
 .delivery p { font-size: var(--text-lead); margin: var(--space-md) 0 var(--space-2xl); }
 .phones { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-lg) var(--space-3xl); }
-.phones a { font: 700 clamp(2.25rem, 5vw, 4.5rem)/1 var(--font-body); text-decoration: none; border-bottom: 2px solid color-mix(in oklch, var(--color-accent-ink) 40%, transparent); }
-.phones a:hover { border-bottom-color: var(--color-accent-ink); }
+.phones li { display: flex; align-items: baseline; gap: var(--space-lg); }
+.phones .wa { font-size: var(--text-lg); font-weight: 700; color: var(--color-accent-ink); text-underline-offset: 6px; }
+.phones .wa:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.phones .num { font: 700 clamp(2.25rem, 5vw, 4.5rem)/1 var(--font-body); text-decoration: none; border-bottom: 2px solid color-mix(in oklch, var(--color-accent-ink) 40%, transparent); }
+.phones .num:hover { border-bottom-color: var(--color-accent-ink); }
 
 .find { padding-block: var(--section-gap); }
 .addr { font: 600 var(--text-display-s)/1.3 var(--font-display); margin: 0 0 var(--space-lg); max-width: 22ch; }
@@ -62,10 +67,34 @@ a { color: inherit; }
 .foot p { margin: 0; }
 .credit { font-size: var(--text-sm); color: var(--color-muted); }
 
+.feast { padding-block: 0 var(--section-gap); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: var(--gap-columns); align-items: end; }
+.feast h2 { font-size: var(--text-section); }
+.feast p { color: var(--color-ink-2); font-size: var(--text-lead); margin: var(--space-md) 0 0; max-width: 28ch; }
+.feast figure, .room figure { margin: 0; border-radius: var(--radius-card); overflow: hidden; }
+.feast img, .room img { width: 100%; height: 100%; object-fit: cover; }
+.feast__a { aspect-ratio: 4 / 5; }
+.feast__b { aspect-ratio: 3 / 4; }
+.room { padding-block: 0 var(--section-gap); }
+.room h2 { font-size: var(--text-section); margin-bottom: var(--space-2xl); }
+.room__pics { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--gap-columns); }
+.room__pics figure { aspect-ratio: 4 / 3; }
+.room__pics figure:last-child { aspect-ratio: auto; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes push { from { transform: scale(1); } to { transform: scale(1.08); } }
+.rise { animation: rise 900ms var(--ease-out) both; }
+.r0 { animation-delay: 0ms; } .r1 { animation-delay: 150ms; } .r2 { animation-delay: 320ms; } .r3 { animation-delay: 480ms; }
+.hero__photo img { animation: push 14s ease-in-out 1s infinite alternate; }
+.js .reveal { opacity: 0; transform: translateY(32px); transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out); }
+.js .reveal.in { opacity: 1; transform: none; }
+
 @media (max-width: 60rem) {
+  .feast { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .feast__text { grid-column: 1 / -1; }
+  .room__pics { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: var(--space-xl); padding-top: var(--space-lg); }
   .hero__photo { order: -1; aspect-ratio: 1; }
-  .dishes { grid-template-columns: minmax(0, 1fr); }
+  .dishes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-md); }
   .nav nav { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .btn { transition: background-color var(--dur-short) linear; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: background-color var(--dur-short) linear; } .rise, .hero__photo img { animation: none; } .js .reveal { opacity: 1; transform: none; transition: none; } .dish img { transition: none; } }
