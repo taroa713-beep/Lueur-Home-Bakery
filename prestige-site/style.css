@@ -2,7 +2,7 @@
  * paper: oklch(16% 0.012 20) · accent: oklch(55% 0.2 25) · display: El Messiri · body: Tajawal · hero: headline and call beside the fish platter · nav: logo, three links, call · footer: logo mast with credit · imagery: the restaurant's own photographs · signature: their couscous set large in the hero, slowly pushing in
  * axes: dark/serif-arabic/red · posture: split · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H3 E3 S3 R2 V3 · weakest: R, photos are phone screenshots so they sit in framed slots the owner's originals replace */
-/* Hallmark · waive 11: the owner asked for more motion, so dish photos push in on hover */
+/* Hallmark · waive 11 · .dish:hover img scales 1.06 with a reduced-motion off switch · the owner asked for more motion on the dishes */
 @import url("./tokens.css");
 @import url("./base.css");
 
