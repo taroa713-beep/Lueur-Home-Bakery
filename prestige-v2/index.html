@@ -1,452 +1,306 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-page="home">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مطعم بريستيج | تمنراست</title>
-<meta name="claude:search" content="A multi-page restaurant website in Arabic, French and English for a restaurant in Tamanrasset, red and black. Visitors browse the menu of dishes, a photo gallery with a lightbox, and send an order to WhatsApp from a form. Hero photo slideshow with cinematic transitions, glass panels and scroll animations.">
-<meta name="description" content="مطعم بريستيج وسط مدينة تمنراست قدام محطة أوتول: مندي، كبسة، كسكس، بسطيلة، مشوي ووجبات سريعة. التوصيل طول النهار.">
+<title>سفرة بريستيج · المنيو</title>
+<meta name="claude:search" content="An interactive restaurant menu in Arabic laid out as round plates on a red tablecloth with traditional woven bands. Tap a plate and the view glides in to it, showing the dish name, choices and an add-to-order button; the order basket sends everything to WhatsApp. Like a 3D table menu or interactive food menu.">
 <meta name="theme-color" content="#120809">
-<meta name="robots" content="noindex, nofollow"><!-- Proposal preview: remove this line when the site goes live -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="مطعم بريستيج | تمنراست">
-<meta property="og:description" content="مطعم بريستيج وسط مدينة تمنراست قدام محطة أوتول: مندي، كبسة، كسكس، بسطيلة، مشوي ووجبات سريعة. التوصيل طول النهار.">
-<meta property="og:image" content="assets/img/food/couscous.jpg">
-<meta property="og:locale" content="ar_DZ">
 <link rel="icon" href="assets/img/food/logo.jpg" type="image/jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700&family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Manrope:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>/* apply saved language before paint to avoid a flash */(function(){try{var q=new URLSearchParams(location.search).get('lang');var l=q||localStorage.getItem('site-lang')||'ar';if(l==='fr'||l==='en'){document.documentElement.lang=l;document.documentElement.dir='ltr';document.documentElement.classList.add('i18n-pending');}}catch(e){}})();</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"مطعم بريستيج / Restaurant Prestige","servesCuisine":["Algerian","Middle Eastern","Fast food"],"telephone":"+213664795450","address":{"@type":"PostalAddress","streetAddress":"Centre-ville, face à la gare routière","addressLocality":"Tamanrasset","addressCountry":"DZ"}}
-</script>
-</head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;
+  --cloth:#8e1219;--cloth-2:#6f0c12;--night:#120809;--ink:#fff8ef;--muted:rgba(255,248,239,.72);
+  --gold:#ffc83d;--gold-ink:#2a1406;--rim:#ece6dc;--line:rgba(255,255,255,.16);
+  --ease:cubic-bezier(.65,0,.2,1);--out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--night);color:var(--ink);font:16px/1.55 Tajawal,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,p{margin:0}
 
-<body class="page-home">
-<a class="skip-link" href="#main" data-t="skip">روح للمحتوى</a>
-<header class="site-header" data-header>
-  <div class="container">
-  <div class="header-inner">
-    <a class="brand" href="index.html" data-t-attr="aria-label:brand.full" aria-label="مطعم بريستيج">
-      <img class="brand-mark" src="assets/img/food/logo.jpg" alt="" width="88" height="88">
-      <span class="brand-text"><span class="brand-name" data-t="brand.name">بريستيج</span><span class="brand-tag" data-t="brand.tag">مطعم · وسط تمنراست</span></span>
-    </a>
-    <nav class="main-nav" data-t-attr="aria-label:nav.primary" aria-label="القائمة الرئيسية">
-      <ul>
-        <li><a href="index.html" data-nav="home" aria-current="page" data-t="nav.home">الرئيسية</a></li>
-        <li><a href="about.html" data-nav="about" data-t="nav.about">المطعم</a></li>
-        <li><a href="sofra.html" data-nav="services" data-t="nav.services">المنيو</a></li>
-        <li><a href="gallery.html" data-nav="gallery" data-t="nav.gallery">الصور</a></li>
-        <li><a href="contact.html" data-nav="contact" data-t="nav.contact">اطلب</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <div class="header-social">
-        <a href="https://www.tiktok.com/@prestige_restau11" target="_blank" rel="noopener" data-t-attr="aria-label:common.facebook" aria-label="تيك توك"><svg class="i" aria-hidden="true"><use href="#i-fb"/></svg></a>
-        <a href="tel:+213555154701" data-t-attr="aria-label:cta.call" aria-label="عيّط للمطعم"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></a>
-      </div>
-      <div class="lang-switch" role="group" data-t-attr="aria-label:nav.lang" aria-label="اختار اللغة">
-        <button type="button" data-lang-btn="ar" lang="ar">عربي</button>
-        <button type="button" data-lang-btn="fr" lang="fr">FR</button>
-        <button type="button" data-lang-btn="en" lang="en">EN</button>
-      </div>
-      <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open data-t-attr="aria-label:common.openMenu" aria-label="افتح القائمة"><span></span><span></span></button>
-    </div>
-  </div>
-  </div>
+/* ── The table ───────────────────────────── */
+#view{position:fixed;inset:0;overflow:hidden;perspective:1400px}
+#table{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.1s var(--ease);will-change:transform}
+#cloth{position:absolute;inset:-60%;
+  background:
+   radial-gradient(60% 50% at 50% 45%,rgba(255,255,255,.08),transparent 70%),
+   repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 2px,transparent 2px 5px),
+   repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px),
+   linear-gradient(var(--cloth),var(--cloth-2))}
+.band{position:absolute;left:-60%;right:-60%;height:46px;background:#140707 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='46'%3E%3Crect width='56' height='46' fill='%23140707'/%3E%3Cpath d='M0 6h56M0 40h56' stroke='%23f4ead8' stroke-width='2'/%3E%3Cpath d='M0 23l7-8 7 8 7-8 7 8 7-8 7 8 7-8 7 8' fill='none' stroke='%23ffc83d' stroke-width='2'/%3E%3Cpath d='M28 13l6 10-6 10-6-10z' fill='%23c8161f'/%3E%3Cpath d='M28 18l3 5-3 5-3-5z' fill='%23f4ead8'/%3E%3Cpath d='M0 31l7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6' fill='none' stroke='%23f4ead8' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x center/auto 100%;box-shadow:0 0 0 3px rgba(0,0,0,.25),0 12px 24px -10px rgba(0,0,0,.6)}
+.band.top{top:5%}.band.bot{bottom:4%}
+
+.plate{position:absolute;border-radius:50%;transform:translate(-50%,-50%);
+  padding:calc(var(--s,100px)*.075);background:radial-gradient(circle,#fff 62%,#e4ddd1 69%,#cfc6b8 71.5%,var(--rim) 73%,#fff 92%,#d8cfc2 100%);
+  box-shadow:0 2.2vmin 3.5vmin -1vmin rgba(0,0,0,.65),0 .5vmin 1vmin rgba(0,0,0,.35);
+  transition:filter .6s,opacity .6s,box-shadow .4s}
+.plate img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1);transition:transform .7s var(--out)}
+.plate:hover img{transform:rotate(-8deg) scale(1.03)}
+.plate .tag{position:absolute;left:50%;bottom:-.9em;transform:translateX(-50%);white-space:nowrap;font:600 clamp(11px,1.5vmin,14px)/1 Tajawal;color:var(--ink);background:rgba(18,8,9,.82);padding:.45em .9em;border-radius:99px;border:1px solid var(--line);transition:opacity .4s}
+.dim .plate:not(.hit){filter:saturate(.35) brightness(.55);opacity:.75}
+.zoomed .plate:not(.on){filter:blur(3px) brightness(.55)}
+.zoomed .plate .tag{opacity:0}
+.plate.on{z-index:2}
+.steam{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .8s}
+.plate.on .steam{opacity:1}
+.steam i{position:absolute;bottom:55%;width:18%;height:38%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);filter:blur(6px);animation:rise 3.2s ease-in infinite}
+.steam i:nth-child(1){left:34%}.steam i:nth-child(2){left:50%;animation-delay:1.1s}.steam i:nth-child(3){left:42%;animation-delay:2.1s}
+@keyframes rise{0%{transform:translateY(20%) scale(.6);opacity:0}30%{opacity:.8}100%{transform:translateY(-120%) scale(1.4);opacity:0}}
+
+/* ── Chrome ───────────────────────────── */
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:12px;padding:14px clamp(14px,3vw,32px);background:linear-gradient(rgba(18,8,9,.85),transparent)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+.brand b{font:700 22px/1 'El Messiri';color:var(--gold)}
+.brand small{display:block;font-size:12px;color:var(--muted)}
+.pill{min-height:44px;padding:0 18px;white-space:nowrap;border-radius:99px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:transform .2s,background .2s}
+.pill:active{transform:scale(.96)}
+.pill.light{background:var(--ink);color:#1b0a0b}
+.pill.gold{background:var(--gold);color:var(--gold-ink)}
+.pill.ghost{background:rgba(18,8,9,.6);border:1px solid var(--line)}
+.count{min-width:22px;height:22px;border-radius:99px;background:#c8161f;color:#fff;font-size:12px;display:grid;place-items:center;padding:0 6px}
+.bump{animation:bump .5s var(--out)}@keyframes bump{40%{transform:scale(1.18)}}
+
+nav.cats{position:fixed;inset:auto 0 0;z-index:10;display:flex;gap:8px;justify-content:center;overflow-x:auto;padding:14px clamp(14px,3vw,32px) max(14px,env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(18,8,9,.9));scrollbar-width:none}
+nav.cats button{flex:none;min-height:42px;padding:0 16px;border-radius:99px;background:rgba(18,8,9,.7);border:1px solid var(--line);font-weight:500;font-size:15px}
+nav.cats button[aria-pressed=true]{background:var(--ink);color:#1b0a0b;border-color:var(--ink)}
+
+.hint{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:9;background:rgba(18,8,9,.78);border:1px solid var(--line);padding:8px 16px;border-radius:99px;font-size:14px;transition:opacity .5s}
+.zoomed .hint{opacity:0}
+
+/* ── Dish panel ───────────────────────────── */
+#panel{position:fixed;z-index:8;top:50%;inset-inline-start:clamp(20px,6vw,90px);width:min(440px,38vw);transform:translateY(-50%);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.zoomed #panel{opacity:1;visibility:visible;transition-delay:.45s}
+#panel .cat{color:var(--gold);font-weight:700;font-size:15px}
+#panel h1{font:700 clamp(40px,5.4vw,72px)/1.05 'El Messiri';color:var(--gold);margin:.15em 0 .2em;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+#panel .desc{color:var(--ink);font-size:18px;max-width:30em}
+#panel .price{margin-top:10px;color:var(--muted);font-size:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.opts button{min-height:42px;padding:0 16px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid var(--line);font-weight:700}
+.opts button[aria-pressed=true]{background:var(--ink);color:#1b0a0b}
+.row{display:flex;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;background:rgba(18,8,9,.5)}
+.qty button{width:44px;height:44px;font-size:22px}
+.qty output{min-width:28px;text-align:center;font-weight:700}
+.nav2{display:flex;gap:10px;margin-top:26px}
+.round{width:46px;height:46px;border-radius:50%;background:rgba(18,8,9,.6);border:1px solid var(--line);display:grid;place-items:center;font-size:20px}
+#panel .back{margin-inline-start:auto}
+.added{color:var(--gold);font-weight:700;font-size:14px;min-height:1.4em;margin-top:8px}
+
+/* ── Basket ───────────────────────────── */
+#basket{position:fixed;z-index:20;inset:0;display:none;background:rgba(0,0,0,.55)}
+#basket.open{display:block}
+#basket .sheet{position:absolute;inset-block:0;inset-inline-start:0;width:min(420px,100%);background:#1a0b0c;border-inline-end:1px solid var(--line);display:flex;flex-direction:column;animation:slide .45s var(--out)}
+@keyframes slide{from{transform:translateX(-100%)}}
+.sheet header{position:static;background:none;padding:18px 20px;border-bottom:1px solid var(--line)}
+.sheet h2{font:700 26px/1 'El Messiri';color:var(--gold);margin-inline-end:auto}
+.items{flex:1;overflow:auto;padding:8px 20px;list-style:none;margin:0}
+.items li{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.items img{width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 3px var(--rim)}
+.items b{display:block;font-size:16px}.items small{color:var(--muted)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+.form{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.form label{font-size:14px;color:var(--muted)}
+.form input,.form textarea{width:100%;font:16px Tajawal;color:var(--ink);background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.form textarea{min-height:64px;resize:vertical}
+.nums{display:flex;gap:8px}
+.nums label{flex:1;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px;cursor:pointer}
+.nums input{width:auto;accent-color:var(--gold)}
+.send{justify-content:center;width:100%;min-height:52px;font-size:17px}
+.note{font-size:13px;color:var(--muted)}
+.note span{direction:ltr;unicode-bidi:isolate}
+
+/* ── Phones ───────────────────────────── */
+@media (max-aspect-ratio:4/5){
+  .band{height:34px}.band.top{top:7%}.band.bot{bottom:9%}
+  .brand small{display:none}
+  header .pill{padding:0 13px;font-size:14px}
+  .hide-sm{display:none}
+  #panel{inset:auto 0 0;top:auto;width:auto;transform:none;padding:18px 18px 92px;background:linear-gradient(transparent,rgba(18,8,9,.94) 18%);}
+  #panel h1{font-size:40px}
+  #panel .desc{font-size:16px}
+  .nav2{position:absolute;top:-58px;inset-inline:18px;margin:0;justify-content:space-between}
+  .hint{top:72px;bottom:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  #table,.plate img{transition:none}
+  .steam{display:none}
+  #basket .sheet{animation:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="home.html"><img src="assets/img/food/logo.jpg" alt="" width="44" height="44"><span><b>بريستيج</b><small>وسط تمنراست · قدام محطة أوتول</small></span></a>
+  <a class="pill ghost hide-sm" href="home.html">الموقع</a>
+  <button class="pill ghost" id="all" type="button">السفرة كاملة</button>
+  <button class="pill gold" id="openBasket" type="button">طلبك <span class="count" id="count">0</span></button>
 </header>
 
-<div class="mobile-menu" id="mobile-menu" data-menu hidden>
-  <div class="mobile-menu-inner">
-    <div class="mobile-menu-top">
-      <span class="mobile-menu-label" data-t="common.menu">القائمة</span>
-      <button class="menu-close" type="button" data-menu-close data-t-attr="aria-label:common.close" aria-label="اغلق"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
-    </div>
-    <nav data-t-attr="aria-label:nav.primary" aria-label="القائمة الرئيسية">
-      <ol class="mobile-nav">
-        <li><a href="index.html" data-nav="home" aria-current="page"><span class="num">01</span><span data-t="nav.home">الرئيسية</span></a></li>
-        <li><a href="about.html" data-nav="about"><span class="num">02</span><span data-t="nav.about">المطعم</span></a></li>
-        <li><a href="sofra.html" data-nav="services"><span class="num">03</span><span data-t="nav.services">المنيو</span></a></li>
-        <li><a href="gallery.html" data-nav="gallery"><span class="num">04</span><span data-t="nav.gallery">الصور</span></a></li>
-        <li><a href="contact.html" data-nav="contact"><span class="num">05</span><span data-t="nav.contact">اطلب</span></a></li>
-      </ol>
-    </nav>
-    <div class="mobile-menu-bottom">
-      <a class="btn btn-gold btn-block" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></a>
-      <div class="mobile-contact">
+<main id="view" aria-label="سفرة المنيو">
+  <div id="table">
+    <div id="cloth"></div>
+    <div class="band top"></div>
+    <div class="band bot"></div>
+  </div>
+</main>
+
+<p class="hint" id="hint">اضغط على أي صحن 👆</p>
+
+<section id="panel" aria-live="polite">
+  <p class="cat" id="pCat"></p>
+  <h1 id="pName"></h1>
+  <p class="desc" id="pDesc"></p>
+  <div class="opts" id="pOpts"></div>
+  <div class="row">
+    <div class="qty"><button type="button" id="qMinus" aria-label="نقّص">−</button><output id="qVal">1</output><button type="button" id="qPlus" aria-label="زيد">+</button></div>
+    <button class="pill gold" id="add" type="button">ضيفه للطلب</button>
+  </div>
+  <p class="added" id="added"></p>
+  <p class="price">الأسعار: اسقسي في الواتساب</p>
+  <div class="nav2">
+    <button class="round" id="prev" type="button" aria-label="الصحن اللي قبل">→</button>
+    <button class="round" id="next" type="button" aria-label="الصحن اللي بعد">←</button>
+    <button class="pill ghost back hide-sm" id="back" type="button">رجوع للسفرة</button>
+  </div>
+</section>
+
+<nav class="cats" id="cats" aria-label="الأقسام"></nav>
+
+<div id="basket" role="dialog" aria-modal="true" aria-label="طلبك">
+  <div class="sheet">
+    <header><h2>طلبك</h2><button class="round" id="closeBasket" type="button" aria-label="اغلق">✕</button></header>
+    <ul class="items" id="items"></ul>
+    <form class="form" id="orderForm">
+      <label for="oName">الاسم</label>
+      <input id="oName" name="name" autocomplete="name">
+      <label for="oAddr">العنوان للتوصيل (إذا حبيت التوصيل)</label>
+      <input id="oAddr" name="addr" autocomplete="street-address">
+      <label for="oNote">ملاحظة</label>
+      <textarea id="oNote" name="note"></textarea>
+      <div class="nums" role="radiogroup" aria-label="رقم الواتساب">
+        <label><input type="radio" name="num" id="n1" value="213664795450" checked> <span dir="ltr">0664 79 54 50</span></label>
+        <label><input type="radio" name="num" id="n2" value="213555154701"> <span dir="ltr">0555 15 47 01</span></label>
       </div>
-      <div class="lang-switch lang-switch-light" role="group" data-t-attr="aria-label:nav.lang" aria-label="اختار اللغة">
-        <button type="button" data-lang-btn="ar" lang="ar">عربي</button>
-        <button type="button" data-lang-btn="fr" lang="fr">Français</button>
-        <button type="button" data-lang-btn="en" lang="en">English</button>
-      </div>
-    </div>
+      <button class="pill gold send" type="submit">ابعث الطلب في الواتساب</button>
+      <p class="note">الرسالة تتحضّر في الواتساب، وما تتبعث حتى تضغط إرسال من تمّ. ولا عيّط: <span>0664 79 54 50</span> · <span>0555 15 47 01</span></p>
+    </form>
   </div>
 </div>
 
-<main id="main">
-<!-- ═════════ HERO — rounded photo card with floating glass panels ═════════ -->
-<section class="hero2">
-  <div class="container">
-    <div class="hero-card">
-      <div class="hero-slides" aria-hidden="true" data-hero-slides>
-        <div class="hero-slide is-active"><img class="hero-bg" src="assets/img/food/couscous.jpg" width="1600" height="1000" fetchpriority="high" alt=""></div>
-        <div class="hero-slide"><img class="hero-bg" src="assets/img/food/fish.jpg" width="1600" height="1000" loading="lazy" alt=""></div>
-        <div class="hero-slide"><img class="hero-bg" src="assets/img/food/gratin.jpg" width="1600" height="1000" loading="lazy" alt=""></div>
-        <div class="hero-slide"><img class="hero-bg" src="assets/img/food/bastilla.jpg" width="1600" height="1000" loading="lazy" alt=""></div>
-        <span class="hero-sweep" data-hero-sweep></span>
-      </div>
-      <span class="hero-glow" aria-hidden="true"></span>
-      <div class="hero-dots" data-hero-dots role="group" data-t-attr="aria-label:v2.slides" aria-label="صور الواجهة"><button type="button" aria-current="true"></button><button type="button"></button><button type="button"></button><button type="button"></button></div>
-      <span class="hero-shade" aria-hidden="true"></span>
+<script>
+{
+const CATS=[['all','الكل'],['dar','صحون الدار'],['rice','الروز'],['grill','المشوي والقلية'],['fast','وجبات سريعة'],['feast','العزايم']];
+const DISHES=[
+ {id:'couscous',cat:'dar',name:'كسكس',desc:'كسكس بالخضرة واللحم، الصحن اللي ما يتخلاش.'},
+ {id:'mandi',cat:'rice',name:'مندي',desc:'روز مبخّر مع اللحم ولا الدجاج، على حساب واش تحب.',opts:['لحم','دجاج']},
+ {id:'fish',cat:'rice',name:'كبسة الحوت',desc:'حوتة مشوية كاملة فوق الروز الأصفر، بنّة تاع الدار.'},
+ {id:'bastilla',cat:'dar',name:'بسطيلة بالدجاج',desc:'ورقة تقرمش برّا، ودجاج يذوب داخل.'},
+ {id:'gratin',cat:'dar',name:'قراتان بالفرماج',desc:'قراتان بالدجاج والفرماج، يخرج من الفور سخون.'},
+ {id:'chops',cat:'grill',name:'مشوي مع فريت',desc:'كوطلات مشوية مع فريت، صحن يشبّع.'},
+ {id:'liver',cat:'grill',name:'قلية مشكّلة',desc:'كبدة، لحم وسكالوب في صحن واحد مع فريت.'},
+ {id:'soup',cat:'dar',name:'شوربة',desc:'شوربة سخونة تحلّ بيها الماكلة.'},
+ {id:'burger',cat:'fast',name:'وجبات سريعة',desc:'للي مستعجل: سندويتش ساخن مع فريت.'},
+ {id:'fruits',cat:'feast',name:'صينية فواكه',desc:'صينية فواكه للعزايم والأعراس والجمعات. اتصل قبل باش نحضّرو.'},
+ {id:'salad',cat:'feast',name:'أورديف وسلاطة',desc:'صينية أورديف ملوّنة للعزايم. اتصل قبل باش نحضّرو.'}];
+// [x%, y%, size] — wide: size in vmin, tall: size in vw
+const WIDE={couscous:[50,50,36],mandi:[27,40,26],fish:[73,40,26],bastilla:[34,74,23],gratin:[66,74,22],chops:[13,66,20],liver:[87,66,20],soup:[70,16,15],salad:[30,16,15],burger:[10,30,17],fruits:[90,30,19]};
+const TALL={burger:[20,14,26],soup:[50,14,24],fruits:[80,14,28],mandi:[27,31,38],fish:[73,31,38],couscous:[50,50,46],bastilla:[27,68,36],gratin:[73,68,34],chops:[20,83,28],liver:[50,83,26],salad:[80,83,28]};
+const catName=Object.fromEntries(CATS);
+const $=i=>document.getElementById(i);
+const table=$('table'),body=document.body,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=-1,qty=1,opt=null,cart=[];
+try{cart=JSON.parse(localStorage.getItem('prestige-cart')||'[]')}catch(e){}
 
-      <!-- Booking bar (glass) -->
-      <form class="book-bar glass" data-quick-book data-t-attr="aria-label:v2.bar.form" aria-label="طلب سريع">
-        <div class="bar-item">
-          <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
-          <span><span class="bar-label" data-t="v2.bar.loc">العنوان</span><span class="bar-value" data-t="v2.bar.city">وسط تمنراست</span></span>
-        </div>
-        <label class="bar-item bar-select">
-          <svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>
-          <span><span class="bar-label" data-t="v2.bar.svc">الصحن</span>
-          <select name="service" class="bar-value">
-            <option value="" data-t="v2.bar.choose">اختار الصحن</option>
-            <option value="svc1" data-t="svc1.name">مندي لحم ولا دجاج</option>
-            <option value="svc2" data-t="svc2.name">كبسة الحوت</option>
-            <option value="svc3" data-t="svc3.name">مشوي مع فريت</option>
-            <option value="svc4" data-t="svc4.name">كسكس</option>
-            <option value="svc5" data-t="svc5.name">بسطيلة بالدجاج</option>
-            <option value="svc6" data-t="svc6.name">قراتان بالفرماج</option>
-            <option value="svc7" data-t="svc7.name">قلية كبدة، لحم وسكالوب</option>
-            <option value="other" data-t="v2.bar.other">حاجة أخرى</option>
-          </select></span>
-        </label>
-        <div class="bar-item">
-          <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
-          <span><span class="bar-label" data-t="v2.bar.hours">التوصيل</span><span class="bar-value" data-t="v2.bar.hoursVal">طول النهار</span></span>
-        </div>
-        <button class="btn btn-primary bar-btn" type="submit"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></button>
-      </form>
+const els=DISHES.map((d,i)=>{
+  const b=document.createElement('button');b.type='button';b.className='plate';b.dataset.cat=d.cat;
+  b.setAttribute('aria-label',d.name);
+  b.innerHTML=`<img src="assets/img/plates/${d.id}.webp" alt="" draggable="false"><span class="steam"><i></i><i></i><i></i></span><span class="tag">${d.name}</span>`;
+  b.addEventListener('click',()=>cur===i?null:zoom(i));
+  table.appendChild(b);return b;});
 
-      <!-- Vertical icon rail -->
-      <nav class="hero-rail glass" data-t-attr="aria-label:nav.primary" aria-label="القائمة الرئيسية">
-        <a href="index.html" class="is-active" data-t-attr="aria-label:nav.home" aria-label="الرئيسية"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></a>
-        <a href="services.html" data-t-attr="aria-label:nav.services" aria-label="المنيو"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg></a>
-        <a href="gallery.html" data-t-attr="aria-label:nav.gallery" aria-label="الصور"><svg class="i" aria-hidden="true"><use href="#i-image"/></svg></a>
-        <a href="contact.html" data-t-attr="aria-label:nav.contact" aria-label="اطلب"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a>
-        <span class="rail-sep" aria-hidden="true"></span>
-        <a href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener" data-t-attr="aria-label:cta.whatsapp" aria-label="اطلب بالواتساب"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></a>
-      </nav>
+const tall=()=>innerWidth/innerHeight<.8;
+function layout(){
+  const L=tall()?TALL:WIDE,u=tall()?innerWidth/100:Math.min(innerWidth,innerHeight)/100;
+  DISHES.forEach((d,i)=>{const [x,y,s]=L[d.id],e=els[i];e.style.left=x+'%';e.style.top=y+'%';e.style.width=e.style.height=(s*u)+'px';e.style.setProperty('--s',(s*u)+'px');});
+  if(cur>-1)zoom(cur,true);
+}
+function zoom(i,quiet){
+  cur=i;const d=DISHES[i],e=els[i],W=innerWidth,H=innerHeight;
+  const px=parseFloat(e.style.left)/100*W,py=parseFloat(e.style.top)/100*H,ps=parseFloat(e.style.width);
+  const t=tall()?{x:.5*W,y:.3*H,s:.66*W}:{x:.36*W,y:.52*H,s:Math.min(.64*H,.46*W)};
+  const k=t.s/ps;
+  table.style.transform=`translate(${t.x-px*k}px,${t.y-py*k}px) scale(${k})`;
+  els.forEach(x=>x.classList.toggle('on',x===e));
+  body.classList.add('zoomed');body.classList.remove('dim');
+  $('pCat').textContent=catName[d.cat];$('pName').textContent=d.name;$('pDesc').textContent=d.desc;
+  opt=d.opts?d.opts[0]:null;qty=1;$('qVal').textContent=1;$('added').textContent='';
+  $('pOpts').innerHTML=(d.opts||[]).map(o=>`<button type="button" aria-pressed="${o===opt}">${o}</button>`).join('');
+  [...$('pOpts').children].forEach(btn=>btn.addEventListener('click',()=>{opt=btn.textContent;[...$('pOpts').children].forEach(x=>x.setAttribute('aria-pressed',x===btn))}));
+  setCat(d.cat,true);
+}
+function reset(){
+  cur=-1;table.style.transform='';body.classList.remove('zoomed');els.forEach(x=>x.classList.remove('on'));setCat('all',true);
+}
+function setCat(c,silent){
+  [...$('cats').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  if(silent)return;
+  if(c==='all'){reset();return}
+  const first=DISHES.findIndex(d=>d.cat===c);
+  reset();body.classList.add('dim');els.forEach(e=>e.classList.toggle('hit',e.dataset.cat===c));
+  [...$('cats').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  setTimeout(()=>{if(!body.classList.contains('zoomed'))zoom(first)},still?0:650);
+}
+$('cats').innerHTML=CATS.map(([c,n])=>`<button type="button" data-c="${c}" aria-pressed="${c==='all'}">${n}</button>`).join('');
+[...$('cats').children].forEach(b=>b.addEventListener('click',()=>setCat(b.dataset.c)));
 
-      <div class="hero-copy2">
-        <p class="eyebrow eyebrow-light reveal" data-t="home.eyebrow">مطعم بريستيج · تمنراست</p>
-        <h1 class="hero-title reveal" data-t="home.h1">أكلة سخونة<br>وسط تمنراست</h1>
-        <p class="hero-alt reveal" dir="auto" data-t="home.alt">Restaurant Prestige</p>
-        <p class="hero-lead reveal" data-t="home.lead">كولها عندنا في الصالة، ولا نوصلوهالك للدار طول النهار.</p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-light" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></a>
-          <a class="btn btn-glass" href="sofra.html"><span data-t="cta.discover">شوف المنيو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-
-      <!-- Glass card: complete care -->
-      <a class="glass-card care-card glass reveal" href="services.html">
-        <span class="care-t" data-t="v2.care.t">المنيو</span>
-        <span class="care-d" data-t="v2.care.d">من الكسكس حتى المندي.</span>
-        <span class="care-row">
-          <span class="care-num">07<small data-t="v2.care.label">صحون مختارة</small></span>
-          <span class="care-thumbs" aria-hidden="true">
-            <img src="assets/img/food/mandi.jpg" alt="" width="44" height="44" loading="lazy"><img src="assets/img/food/couscous.jpg" alt="" width="44" height="44" loading="lazy"><img src="assets/img/food/liver.jpg" alt="" width="44" height="44" loading="lazy">
-          </span>
-          <span class="round-btn"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </span>
-      </a>
-
-      <!-- Glass card: clinic -->
-      <div class="glass-card clinic-card glass reveal">
-        <div class="clinic-top">
-          <span class="clinic-t" data-t="v2.clinic.t">مطعم بريستيج</span>
-          <a class="round-btn round-btn-light" href="contact.html" data-t-attr="aria-label:nav.contact" aria-label="اطلب"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-        <p class="clinic-addr"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-t="v2.clinic.d">وسط تمنراست، قدام محطة أوتول</span></p>
-        <div class="clinic-actions">
-          <a href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span><span data-t="common.whatsapp">واتساب</span></a>
-          <a href="tel:+213664795450"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span data-t="cta.call">عيّط للمطعم</span></a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Gare+routi%C3%A8re+Tamanrasset" target="_blank" rel="noopener"><span class="ca-icon"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span data-t="v2.map">الخريطة</span></a>
-        </div>
-      </div>
-
-      <span class="hero-seal" aria-hidden="true"><img src="assets/img/food/logo.jpg" alt="" width="88" height="88">
-      </span>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ SERVICES — icon cards ═════════ -->
-<section class="section svc2">
-  <div class="container">
-    <div class="section-head center">
-      <p class="eyebrow reveal" data-t="home.svc.eyebrow">المنيو</p>
-      <h2 class="h2 reveal" data-t="home.svc.title">واش تحب تاكل اليوم؟</h2>
-      <p class="lead reveal" data-t="v2.svc.sub">اضغط على الصحن والطلب يتحضّر في الواتساب.</p>
-    </div>
-    <ul class="svc-cards">
-      <li class="reveal"><a class="svc-card" href="services.html#svc1">
-        <span class="svc-photo"><img src="assets/img/food/mandi.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">01</span>
-        <h3 class="svc-card-t" data-t="svc1.name">مندي لحم ولا دجاج</h3>
-        <p class="svc-card-d" data-t="svc1.short">الروز المبخّر مع اللحم ولا الدجاج.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc2">
-        <span class="svc-photo"><img src="assets/img/food/fish.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">02</span>
-        <h3 class="svc-card-t" data-t="svc2.name">كبسة الحوت</h3>
-        <p class="svc-card-d" data-t="svc2.short">حوت مشوي فوق الروز الأصفر.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc3">
-        <span class="svc-photo"><img src="assets/img/food/chops.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">03</span>
-        <h3 class="svc-card-t" data-t="svc3.name">مشوي مع فريت</h3>
-        <p class="svc-card-d" data-t="svc3.short">كوطلات مشوية على الجمر مع فريت.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc4">
-        <span class="svc-photo"><img src="assets/img/food/couscous.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">04</span>
-        <h3 class="svc-card-t" data-t="svc4.name">كسكس</h3>
-        <p class="svc-card-d" data-t="svc4.short">الكسكس بالخضرة واللحم.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc5">
-        <span class="svc-photo"><img src="assets/img/food/bastilla.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">05</span>
-        <h3 class="svc-card-t" data-t="svc5.name">بسطيلة بالدجاج</h3>
-        <p class="svc-card-d" data-t="svc5.short">ورقة مقرمشة محشية بالدجاج.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc6">
-        <span class="svc-photo"><img src="assets/img/food/gratin.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">06</span>
-        <h3 class="svc-card-t" data-t="svc6.name">قراتان بالفرماج</h3>
-        <p class="svc-card-d" data-t="svc6.short">يخرج من الفور سخون.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card" href="services.html#svc7">
-        <span class="svc-photo"><img src="assets/img/food/liver.jpg" alt="" width="600" height="450" loading="lazy"></span>
-        <span class="svc-card-num">07</span>
-        <h3 class="svc-card-t" data-t="svc7.name">قلية كبدة، لحم وسكالوب</h3>
-        <p class="svc-card-d" data-t="svc7.short">ثلاثة في صحن واحد مع فريت.</p>
-        <span class="svc-card-more"><span data-t="common.learnMore">اطلبو</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-      <li class="reveal"><a class="svc-card svc-card-cta" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener">
-        <span class="svc-icon"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></span>
-        <h3 class="svc-card-t" data-t="cta.band.eyebrow">جوعان؟</h3>
-        <p class="svc-card-d" data-t="cta.band.text">اختار الصحن وابعث، والتوصيل طول النهار.</p>
-        <span class="svc-card-more"><span data-t="cta.book">اطلب دركا</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ═════════ WHY US ═════════ -->
-<section class="why">
-  <div class="container">
-    <div class="why-card reveal">
-      <div class="why-brand">
-        <img class="why-mark" src="assets/img/food/logo.jpg" alt="" width="88" height="88">
-        <span class="brand-name" data-t="brand.name">بريستيج</span>
-        <span class="brand-tag" data-t="brand.tag">مطعم · وسط تمنراست</span>
-      </div>
-      <div class="why-body">
-        <h2 class="h3" data-t="v2.why.title">علاش الناس يطلبو من بريستيج</h2>
-        <ul class="why-list">
-          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><h3 data-t="home.e2.t">اطلب بالواتساب</h3><p data-t="home.e2.d">جوج أرقام، ابعث ولا عيّط.</p></li>
-          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><h3 data-t="home.e3.t">توصيل طول النهار</h3><p data-t="home.e3.d">الماكلة توصلك للدار.</p></li>
-          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-grid"/></svg></span><h3 data-t="v2.w3.t">منيو متنوّع</h3><p data-t="v2.w3.d">تقليدي، مشوي وفاست فود.</p></li>
-          <li><span class="why-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><h3 data-t="home.e4.t">جلسات عائلية</h3><p data-t="home.e4.d">بلاصة مريحة للعايلة.</p></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ INSIDE THE CLINIC — carousel ═════════ -->
-<section class="section inside">
-  <div class="container">
-    <div class="section-head split">
-      <div>
-        <p class="eyebrow reveal" data-t="about.photos.eyebrow">من عندنا</p>
-        <h2 class="h2 reveal" data-t="about.photos.title">صحون من المطعم</h2>
-      </div>
-      <div class="carousel-nav reveal">
-        <button type="button" class="round-btn round-btn-outline" data-car-prev data-t-attr="aria-label:v2.inside.prev" aria-label="اللي قبل"><svg class="i i-dir" style="rotate:180deg" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        <button type="button" class="round-btn round-btn-outline" data-car-next data-t-attr="aria-label:v2.inside.next" aria-label="اللي بعد"><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      </div>
-    </div>
-    <ul class="carousel" data-carousel>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/fruits.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g1" alt="صينية فواكه للعزايم"><figcaption data-t="gal.g1">صينية فواكه للعزايم</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/room.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g2" alt="صالة المطعم"><figcaption data-t="gal.g2">صالة المطعم</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/salad.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g4" alt="أورديف وسلاطة"><figcaption data-t="gal.g4">أورديف وسلاطة</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/seats.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g6" alt="جلسات عائلية"><figcaption data-t="gal.g6">جلسات عائلية</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/fish.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g5" alt="كبسة الحوت"><figcaption data-t="gal.g5">كبسة الحوت</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/burger.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g10" alt="وجبات سريعة"><figcaption data-t="gal.g10">وجبات سريعة</figcaption></figure></li>
-      <li class="car-item"><figure class="frame"><img src="assets/img/food/chops.jpg" width="700" height="520" loading="lazy" data-t-attr="alt:gal.g7" alt="مشوي مع فريت"><figcaption data-t="gal.g7">مشوي مع فريت</figcaption></figure></li>
-    </ul>
-    <div class="inside-foot reveal">
-      <p class="small-note" data-t="common.illustr">الصور من صفحة المطعم في تيك توك.</p>
-      <a class="link-arrow" href="gallery.html"><span data-t="about.photos.link">شوف كل الصور</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ DOCTOR ═════════ -->
-<section class="section doctor2">
-  <div class="container">
-    <div class="doc-card reveal">
-      <figure class="arch portrait-placeholder">
-        <img src="assets/img/food/room.jpg" data-t-attr="alt:common.portrait" alt="صالة المطعم" loading="lazy">
-      </figure>
-      <div class="doctor-copy">
-        <p class="eyebrow" data-t="home.doc.eyebrow">المطعم</p>
-        <h2 class="h2 doctor-name" data-t="brand.name">بريستيج</h2>
-        <p class="doctor-role" data-t="home.doc.role">وسط مدينة تمنراست، قدام محطة أوتول</p>
-        <p class="lead" data-t="home.doc.text">صالة مريحة وجلسات عائلية، تجي مع العايلة ولا مع الصحاب وتاكل على راحتك.</p>
-        <div class="doc-actions">
-          <a class="btn btn-primary" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></a>
-          <a class="link-arrow" href="about.html"><span data-t="home.doc.more">شوف المطعم</span><svg class="i i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ TESTIMONIALS (structure only — no invented reviews) ═════════ -->
-
-
-<!-- ═════════ BOOKING CTA with inline form ═════════ -->
-<section class="book2">
-  <div class="container">
-    <div class="book-card reveal">
-      <div class="book-copy">
-        <h2 class="h2" data-t="v2.book.title">اطلب في دقيقة</h2>
-        <p data-t="v2.book.text">اكتب اسمك، رقمك والصحن، والرسالة تتحضّر في الواتساب.</p>
-      </div>
-      <form class="book-form" data-book-form novalidate>
-        <label class="visually-hidden" for="b-name" data-t="form.name">الاسم</label>
-        <input id="b-name" name="name" type="text" autocomplete="name" required data-t-attr="placeholder:form.name" placeholder="الاسم">
-        <label class="visually-hidden" for="b-phone" data-t="form.phone">رقم التيليفون</label>
-        <input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required data-t-attr="placeholder:form.phone" placeholder="رقم التيليفون">
-        <label class="visually-hidden" for="b-service" data-t="v2.service">الصحن</label>
-        <select id="b-service" name="service">
-          <option value="" data-t="v2.service">الصحن</option>
-          <option value="svc1" data-t="svc1.name">مندي لحم ولا دجاج</option>
-          <option value="svc2" data-t="svc2.name">كبسة الحوت</option>
-          <option value="svc3" data-t="svc3.name">مشوي مع فريت</option>
-          <option value="svc4" data-t="svc4.name">كسكس</option>
-          <option value="svc5" data-t="svc5.name">بسطيلة بالدجاج</option>
-          <option value="svc6" data-t="svc6.name">قراتان بالفرماج</option>
-          <option value="svc7" data-t="svc7.name">قلية كبدة، لحم وسكالوب</option>
-          <option value="other" data-t="v2.bar.other">حاجة أخرى</option>
-        </select>
-        <button class="btn btn-gold" type="submit"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></button>
-        <p class="book-status" role="status" data-book-status></p>
-      </form>
-      
-    </div>
-  </div>
-</section>
-
-</main>
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand brand-light" href="index.html" data-t-attr="aria-label:brand.full" aria-label="مطعم بريستيج">
-          <img class="brand-mark" src="assets/img/food/logo.jpg" alt="" width="88" height="88">
-          <span class="brand-text"><span class="brand-name" data-t="brand.name">بريستيج</span><span class="brand-tag" data-t="brand.tag">مطعم · وسط تمنراست</span></span>
-        </a>
-        <p class="footer-desc" data-t="footer.desc">مطعم وسط مدينة تمنراست، قدام محطة أوتول. التوصيل طول النهار.</p>
-        <a class="btn btn-gold btn-sm" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta.book">اطلب دركا</span></a>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-title" data-t="footer.nav">الصفحات</h2>
-        <ul>
-          <li><a href="index.html" data-t="nav.home">الرئيسية</a></li>
-          <li><a href="about.html" data-t="nav.about">المطعم</a></li>
-          <li><a href="services.html" data-t="nav.services">المنيو</a></li>
-          <li><a href="gallery.html" data-t="nav.gallery">الصور</a></li>
-          <li><a href="contact.html" data-t="nav.contact">اطلب</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h2 class="footer-title" data-t="footer.services">المنيو</h2>
-        <ul>
-          <li><a href="services.html#svc1" data-t="svc1.name">مندي لحم ولا دجاج</a></li>
-          <li><a href="services.html#svc2" data-t="svc2.name">كبسة الحوت</a></li>
-          <li><a href="services.html#svc3" data-t="svc3.name">مشوي مع فريت</a></li>
-          <li><a href="services.html#svc4" data-t="svc4.name">كسكس</a></li>
-          <li><a href="services.html#svc5" data-t="svc5.name">بسطيلة بالدجاج</a></li>
-          <li><a href="services.html#svc6" data-t="svc6.name">قراتان بالفرماج</a></li>
-          <li><a href="services.html#svc7" data-t="svc7.name">قلية كبدة، لحم وسكالوب</a></li>
-        </ul>
-      </div>
-      <div class="footer-col footer-contact">
-        <h2 class="footer-title" data-t="footer.contact">تواصل</h2>
-        <ul>
-          <li><span class="footer-label" data-t="common.addressLabel">العنوان</span><address data-t="common.address">وسط مدينة تمنراست، قدام محطة النقل أوتول</address></li>
-        </ul>
-        <div class="footer-social">
-          <a href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener" data-t-attr="aria-label:common.whatsapp" aria-label="واتساب"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></a>
-          <a href="https://www.tiktok.com/@prestige_restau11" target="_blank" rel="noopener" data-t-attr="aria-label:common.facebook" aria-label="تيك توك"><svg class="i" aria-hidden="true"><use href="#i-fb"/></svg></a>
-          <a href="tel:+213664795450" data-t-attr="aria-label:cta.call" aria-label="عيّط للمطعم"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></a>
-        </div>
-      </div>
-    </div>
-    <p class="footer-note" data-t="footer.note">واتساب: <span dir="ltr">0664 79 54 50</span> · <span dir="ltr">0555 15 47 01</span></p>
-    <div class="footer-bottom">
-      <p>© <span>2026</span> <span data-t="brand.full">مطعم بريستيج</span>. <span data-t="footer.rights">كل الحقوق محفوظة.</span></p>
-      <p class="credit"><span data-t="footer.credit">الموقع من تصميم</span> <a href="https://www.instagram.com/kyora_digital/" target="_blank" rel="noopener">Kyora Digital</a></p>
-      <a class="to-top" href="#main" data-t-attr="aria-label:footer.top" aria-label="اطلع للفوق"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></a>
-    </div>
-  </div>
-</footer>
-
-<a class="wa-float" href="https://wa.me/213664795450?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D9%86%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%AC" data-wa target="_blank" rel="noopener" data-t-attr="aria-label:cta.waFloat" aria-label="اطلب بالواتساب"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-float-label" data-t="cta.waFloat">اطلب بالواتساب</span></a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.25 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.22-.08-.39-.12-.55.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06a6.8 6.8 0 0 1-2-1.23 7.5 7.5 0 0 1-1.38-1.72c-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.42-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06c0 1.21.88 2.39 1 2.55.13.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.6c.27 0 .53.04.77.12V9.77a5.68 5.68 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.3 4.3 0 0 1-3.25-1.48Z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
-  <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
-  <symbol id="i-svc1" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M12.5 19.5c7.5 2.4 15.5 2.4 23 0"/><path d="M18 9.4v4M30 9.4v4"/></g></symbol>
-  <symbol id="i-svc2" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M40 3.5v6M37 6.5h6"/><path d="M5 31v4M3 33h4"/></g></symbol>
-  <symbol id="i-svc3" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><circle cx="24" cy="18.5" r="3.6"/></g></symbol>
-  <symbol id="i-svc4" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="m40.5 3.5 1.1 3 3 1.1-3 1.1-1.1 3-1.1-3-3-1.1 3-1.1z"/><path d="m6.5 31 .7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></g></symbol>
-  <symbol id="i-svc5" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><circle cx="37" cy="36" r="7" fill="var(--icon-bg, #fff)"/><path d="M37 32.5v7M33.5 36h7"/></g></symbol>
-  <symbol id="i-svc6" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><path d="M43 30V14m-3.5 3.5L43 14l3.5 3.5"/></g></symbol>
-  <symbol id="i-svc7" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-5 0-8.5 4-7.8 9.5.6 4.8 2.6 7.2 3.4 11.6.9 5 1.3 13.4 4.9 13.4 3.2 0 3.3-8.6 5.4-11.3.9-1.1 1.9-1.1 2.8 0 2.1 2.7 2.2 11.3 5.4 11.3 3.6 0 4-8.4 4.9-13.4.8-4.4 2.8-6.8 3.4-11.6C39.8 12 36.3 8 31.3 8c-3.3 0-5.3 1.8-7.3 1.8S19.3 8 16 8Z"/><rect x="19" y="14.5" width="10" height="7" rx="1.6"/><path d="M8.5 18h10.5M29 18h10.5"/></g></symbol>
-  <symbol id="i-chat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11h32v20H22l-8 7v-7H8z"/><path d="M15 19h18M15 24h11"/></g></symbol>
-  <symbol id="i-shield" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 9 10.5v11C9 31 15.5 38.6 24 43c8.5-4.4 15-12 15-21.5v-11Z"/><path d="m17 24 5 5 9-10"/></g></symbol>
-  <symbol id="i-heart" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40S8 30.5 8 19a8.5 8.5 0 0 1 16-4 8.5 8.5 0 0 1 16 4c0 11.5-16 21-16 21Z"/></g></symbol>
-  <symbol id="i-grid" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="3"/><rect x="27" y="8" width="13" height="13" rx="3"/><rect x="8" y="27" width="13" height="13" rx="3"/><rect x="27" y="27" width="13" height="13" rx="3"/></g></symbol>
-  <symbol id="i-home" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22 24 9l16 13"/><path d="M12 19v19h24V19"/><path d="M20 38V28h8v10"/></g></symbol>
-  <symbol id="i-image" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="34" height="30" rx="4"/><circle cx="17" cy="19" r="3.5"/><path d="m7 33 10-9 8 7 6-5 10 8"/></g></symbol>
-  <symbol id="i-mail" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="11" width="34" height="26" rx="4"/><path d="m8 13 16 12 16-12"/></g></symbol>
-</svg>
-<script src="assets/js/i18n.js"></script>
-<script src="assets/js/main.js"></script>
-
+const step=n=>zoom((cur+n+DISHES.length)%DISHES.length);
+$('next').addEventListener('click',()=>step(1));$('prev').addEventListener('click',()=>step(-1));
+$('back').addEventListener('click',reset);$('all').addEventListener('click',reset);
+$('qMinus').addEventListener('click',()=>{qty=Math.max(1,qty-1);$('qVal').textContent=qty});
+$('qPlus').addEventListener('click',()=>{qty=Math.min(20,qty+1);$('qVal').textContent=qty});
+$('add').addEventListener('click',()=>{
+  const d=DISHES[cur],key=d.id+(opt?':'+opt:''),f=cart.find(x=>x.key===key);
+  if(f)f.q+=qty;else cart.push({key,id:d.id,name:d.name,opt,q:qty});
+  save();$('added').textContent=`تزاد للطلب: ${qty} × ${d.name}${opt?' ('+opt+')':''}`;
+  const c=$('count');c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump');
+});
+function save(){try{localStorage.setItem('prestige-cart',JSON.stringify(cart))}catch(e){}renderCart()}
+function renderCart(){
+  $('count').textContent=cart.reduce((a,x)=>a+x.q,0);
+  $('items').innerHTML=cart.length?cart.map((x,i)=>`<li><img src="assets/img/plates/${x.id}.webp" alt=""><span><b>${x.name}</b><small>${x.opt?x.opt+' · ':''}الكمية: ${x.q}</small></span><span class="qty"><button type="button" data-i="${i}" data-d="-1" aria-label="نقّص">−</button><button type="button" data-i="${i}" data-d="1" aria-label="زيد">+</button></span></li>`).join(''):'<li class="empty">مازال ما زدت والو. ارجع للسفرة واختار صحن.</li>';
+}
+$('items').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const x=cart[+b.dataset.i];x.q+=+b.dataset.d;if(x.q<1)cart.splice(+b.dataset.i,1);save()});
+const basket=$('basket');
+$('openBasket').addEventListener('click',()=>{basket.classList.add('open');$('closeBasket').focus()});
+$('closeBasket').addEventListener('click',()=>basket.classList.remove('open'));
+basket.addEventListener('click',e=>{if(e.target===basket)basket.classList.remove('open')});
+$('orderForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!cart.length){$('items').innerHTML='<li class="empty">زيد صحن على الأقل قبل ما تبعث.</li>';return}
+  const L=['السلام عليكم، طلب من سفرة بريستيج:',''];
+  cart.forEach(x=>L.push(`• ${x.q} × ${x.name}${x.opt?' ('+x.opt+')':''}`));
+  const n=$('oName').value.trim(),a=$('oAddr').value.trim(),t=$('oNote').value.trim();
+  if(n)L.push('','الاسم: '+n);if(a)L.push('العنوان: '+a);if(t)L.push('ملاحظة: '+t);
+  const num=document.querySelector('input[name=num]:checked').value;
+  const url='https://wa.me/'+num+'?text='+encodeURIComponent(L.join('\n'));
+  const w=window.open(url,'_blank','noopener');if(!w)location.href=url;
+});
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(basket.classList.contains('open'))basket.classList.remove('open');else reset()}
+  if(cur>-1&&!basket.classList.contains('open')){if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)}
+});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(layout,120)});
+layout();renderCart();
+// plates land on the table one by one
+if(!still)els.forEach((e,i)=>e.animate([{opacity:0,transform:'translate(-50%,-80%) scale(.7) rotate(-25deg)'},{opacity:1,transform:'translate(-50%,-50%) scale(1) rotate(0)'}],{duration:800,delay:150+i*90,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}));
+setTimeout(()=>$('hint').style.opacity=0,6000);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#orderForm input,#orderForm textarea').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
