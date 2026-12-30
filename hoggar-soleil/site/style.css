@@ -275,8 +275,9 @@ html[dir=rtl] .sky-q{font-style:normal;line-height:1.5}
 .drawer.is-open .drawer-bg{opacity:1}
 .drawer-panel{position:absolute;inset-block:0;inset-inline-end:0;width:min(920px,100%);background:var(--night-2);overflow-y:auto;transform:translateX(100%);transition:transform .6s cubic-bezier(.77,0,.18,1)}
 html[dir=rtl] .drawer-panel{transform:translateX(-100%)}
+html[dir=rtl] .drawer-x{margin:18px auto -62px 18px}
 .drawer.is-open .drawer-panel{transform:none}
-.drawer-x{position:absolute;z-index:3;top:18px;inset-inline-end:18px;width:44px;height:44px;border-radius:50%;background:rgba(13,10,8,.6);backdrop-filter:blur(8px);font-size:16px}
+.drawer-x{position:sticky;z-index:3;top:18px;display:block;margin:18px 18px -62px auto;width:44px;height:44px;border-radius:50%;background:rgba(13,10,8,.6);backdrop-filter:blur(8px);font-size:16px}
 .d-hero{position:relative;height:420px}
 .d-hero img{width:100%;height:100%;object-fit:cover}
 .d-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,var(--night-2))}
