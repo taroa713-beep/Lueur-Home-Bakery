@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');const M=process.argv[2];
+(async()=>{const b=await chromium.launch();
+const shot=async(url,vp,name,fn)=>{const p=await b.newPage({viewport:vp,deviceScaleFactor:2});const e=[];p.on('pageerror',x=>e.push(x.message));await p.goto(url);await p.waitForTimeout(3200);if(fn)await fn(p);await p.screenshot({path:`${M}/${name}.jpg`,quality:90});if(e.length)console.log(name,e);await p.close();};
+const H='file:///home/user/Lueur-Home-Bakery/hoggar-soleil/site/index.html';
+const P='file:///home/user/Lueur-Home-Bakery/prestige-v2/';
+const W={width:1440,height:900};
+const sc=sel=>async p=>{await p.evaluate(s=>{document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,document.querySelector(s).getBoundingClientRect().top+scrollY-20)},sel);await p.waitForTimeout(1800)};
+await shot(H,W,'h_d');await shot(H,{width:820,height:1180},'h_t');await shot(H,{width:390,height:844},'h_m');
+for(const s of ['#about','#circuits','#experiences','#contact']) await shot(H,W,'h_'+s.slice(1),sc(s));
+const z=i=>async p=>{await p.click(`.plate >> nth=${i}`);await p.waitForTimeout(1800)};
+await shot(P+'index.html',W,'p_d');await shot(P+'index.html',{width:820,height:1180},'p_t',z(2));await shot(P+'index.html',{width:390,height:844},'p_m',z(4));
+await shot(P+'home.html',W,'p_1');await shot(P+'index.html',W,'p_2',z(0));await shot(P+'index.html',W,'p_3',z(6));await shot(P+'contact.html',W,'p_4');
+await b.close();})();
