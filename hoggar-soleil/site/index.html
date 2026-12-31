@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoggar Soleil · Agence de voyages à Tamanrasset depuis 1986</title>
+<meta name="description" content="Circuits dans le Hoggar et le Tassili n'Ajjer depuis Tamanrasset et Djanet : méharée, 4x4, trekking et VTT. Agence agréée depuis 1986.">
+<meta name="claude:search" content="Hoggar Soleil travel agency demo site Tamanrasset Hoggar Tassili circuits">
+<meta name="theme-color" content="#0d0a08">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Anton&family=Manrope:wght@400;500;600;700&family=El+Messiri:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-in">
+    <img src="img/logo.webp" alt="" width="84" height="84">
+    <div class="loader-word"><span>H</span><span>O</span><span>G</span><span>G</span><span>A</span><span>R</span></div>
+    <div class="loader-sub">SOLEIL · 1986</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Hoggar Soleil">
+    <img src="img/logo.webp" alt="" width="40" height="40">
+    <span>Hoggar <b>Soleil</b></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about" data-t="nav_about">L'agence</a>
+    <a href="#experiences" data-t="nav_exp">Expériences</a>
+    <a href="#circuits" data-t="nav_circ">Circuits</a>
+    <a href="#moments" data-t="nav_gal">Galerie</a>
+    <a href="#contact" data-t="nav_contact">Contact</a>
+  </nav>
+  <div class="nav-end">
+    <div class="lang" role="group" aria-label="Langue">
+      <button data-lang="fr" aria-pressed="true">FR</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="ar">ع</button>
+    </div>
+    <a class="btn btn-sun nav-cta" href="#contact" data-t="nav_book">Réserver</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero" aria-roledescription="carousel">
+  <div class="hero-slides" id="heroSlides"></div>
+  <div class="hero-shade"></div>
+  <div class="mist"><i></i><i></i><i></i></div>
+
+  <div class="hero-content">
+    <p class="hero-kicker"><span class="line"></span><span data-t="hero_kicker">Agence de voyages · Tamanrasset · depuis 1986</span></p>
+    <h1 class="hero-title" id="heroTitle" aria-live="polite"></h1>
+    <div class="hero-side">
+      <span class="vline"></span>
+      <div>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="#circuits"><span data-t="hero_cta">Voir les circuits</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="play" id="playBtn" type="button" aria-label="Pause"><span class="play-ring"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M7 5l12 7-12 7z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="orbit" id="orbit" aria-label="Destinations"></div>
+
+  <div class="hero-count"><b id="heroNum">01</b><span>/ 04</span><div class="hero-prog"><i id="heroProg"></i></div></div>
+
+  <form class="finder" id="finder">
+    <label class="f-field">
+      <span data-t="f_where">Circuit</span>
+      <select id="fCircuit"></select>
+    </label>
+    <label class="f-field">
+      <span data-t="f_when">Mois de départ</span>
+      <select id="fMonth"></select>
+    </label>
+    <label class="f-field f-small">
+      <span data-t="f_who">Voyageurs</span>
+      <select id="fPeople"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
+    </label>
+    <button class="f-go" type="submit" aria-label="Demander"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Assekrem</span><em>✦</em><span>Tassili n'Ajjer</span><em>✦</em><span>Tadrart</span><em>✦</em><span>Tefedest</span><em>✦</em><span>Erg Admer</span><em>✦</em><span>Atakor</span><em>✦</em><span>Essendilene</span><em>✦</em><span>Tin Merzouga</span><em>✦</em>
+    <span>Assekrem</span><em>✦</em><span>Tassili n'Ajjer</span><em>✦</em><span>Tadrart</span><em>✦</em><span>Tefedest</span><em>✦</em><span>Erg Admer</span><em>✦</em><span>Atakor</span><em>✦</em><span>Essendilene</span><em>✦</em><span>Tin Merzouga</span><em>✦</em>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-art">
+    <div class="about-img" data-parallax="0.12"><img src="img/rockart.webp" alt="Peintures rupestres du Tassili" loading="lazy"></div>
+    <div class="about-badge reveal">
+      <b data-count="1986">1986</b>
+      <span data-t="about_badge">Notre première caravane</span>
+    </div>
+  </div>
+  <div class="about-text">
+    <p class="kicker reveal" data-t="about_k">L'agence</p>
+    <h2 class="h2 reveal" data-t="about_h">Le désert, raconté par ceux qui y sont nés.</h2>
+    <p class="lead reveal" data-t="about_p1">Depuis 1986, Hoggar Soleil organise des circuits à travers le Hoggar, le Tassili n'Ahaggar et le Tassili n'Ajjer, au départ de Tamanrasset ou de Djanet.</p>
+    <p class="reveal" data-t="about_p2">En 4x4, à dos de chameau, à pied ou en VTT : dunes de sable, montagnes volcaniques, aiguilles de roche et gravures rupestres. Hiver comme été.</p>
+    <div class="about-meta reveal">
+      <div><small data-t="about_lic">Licence</small><b>N° 028/91</b></div>
+      <div><small data-t="about_from">Départs</small><b>Tamanrasset · Djanet</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="exp" id="experiences">
+  <div class="ghost" aria-hidden="true" data-drift>EXPÉRIENCES</div>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker reveal" data-t="exp_k">Quatre façons de voyager</p>
+      <h2 class="h2 reveal" data-t="exp_h">Choisissez votre rythme.</h2>
+    </div>
+    <div class="exp-grid" id="expGrid"></div>
+  </div>
+</section>
+
+<!-- CIRCUITS -->
+<section class="circ" id="circuits">
+  <div class="wrap">
+    <div class="sec-head sec-head-row">
+      <div>
+        <p class="kicker reveal" data-t="circ_k">Nos circuits</p>
+        <h2 class="h2 reveal" data-t="circ_h">Huit routes, huit déserts.</h2>
+      </div>
+      <div class="tabs reveal" role="tablist" id="tabs">
+        <button role="tab" aria-selected="true" data-f="all" data-t="tab_all">Tous</button>
+        <button role="tab" aria-selected="false" data-f="meharee" data-t="tab_meh">Méharée</button>
+        <button role="tab" aria-selected="false" data-f="4x4" data-t="tab_4x4">4x4</button>
+        <button role="tab" aria-selected="false" data-f="vtt" data-t="tab_vtt">VTT</button>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Hoggar Soleil en chiffres">
+  <div class="stats-bg" data-parallax="0.2"><img src="img/essendilene.webp" alt="" loading="lazy"></div>
+  <div class="wrap stats-row">
+    <div class="stat reveal"><b data-count="1986">1986</b><span data-t="st1">Année de création</span></div>
+    <div class="stat reveal"><b data-count="8">8</b><span data-t="st2">Circuits</span></div>
+    <div class="stat reveal"><b data-count="4">4</b><span data-t="st3">Façons de voyager</span></div>
+    <div class="stat reveal"><b data-count="15">15</b><span data-t="st4">Jours, notre plus longue méharée</span></div>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section class="moments" id="moments">
+  <div class="wrap sec-head sec-head-row">
+    <div>
+      <p class="kicker reveal" data-t="gal_k">Galerie</p>
+      <h2 class="h2 reveal" data-t="gal_h">Instants capturés.</h2>
+    </div>
+    <p class="drag-hint reveal" data-t="gal_hint">Faites glisser →</p>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Galerie photos"></div>
+</section>
+
+<!-- SKY -->
+<section class="sky" id="sky">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="sky-in">
+    <p class="kicker reveal" data-t="sky_k">Sous le Tropique du Cancer</p>
+    <blockquote class="sky-q reveal" data-t="sky_q">« Vous repartirez comblés, avec une seule idée en tête : revenir. »</blockquote>
+    <p class="sky-by reveal">— Hoggar Soleil</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <p class="kicker reveal" data-t="ct_k">Contact</p>
+      <h2 class="h2 reveal" data-t="ct_h">Préparons votre voyage.</h2>
+      <p class="reveal" data-t="ct_p">Le visa pour le Grand Sud passe par une agence agréée. Écrivez-nous deux à quatre semaines avant votre départ : nous nous occupons de l'invitation.</p>
+      <ul class="ct-list reveal">
+        <li><small data-t="ct_tel">Téléphone / Fax</small><a href="tel:+21329314972" dir="ltr">+213 29 31 49 72</a></li>
+        <li><small>E-mail</small><a href="mailto:hoggarsoleil@hotmail.com">hoggarsoleil@hotmail.com</a></li>
+        <li><small data-t="ct_addr">Adresse</small><span>BP N° 341, Tamanrasset 11000, Algérie</span></li>
+      </ul>
+    </div>
+    <form class="ct-form reveal" id="ctForm">
+      <div class="row2">
+        <label><span data-t="fm_name">Nom</span><input name="name" required autocomplete="name"></label>
+        <label><span data-t="fm_country">Pays</span><input name="country" autocomplete="country-name"></label>
+      </div>
+      <div class="row2">
+        <label><span data-t="f_where">Circuit</span><select name="circuit" id="ctCircuit"></select></label>
+        <label><span data-t="f_who">Voyageurs</span><input name="people" type="number" min="1" value="2"></label>
+      </div>
+      <label><span data-t="fm_msg">Message</span><textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-sun" type="submit"><span data-t="fm_send">Envoyer la demande</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="fm-note" data-t="fm_note">Votre demande s'ouvre dans votre messagerie, prête à envoyer.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-word" aria-hidden="true">HOGGAR SOLEIL</div>
+  <div class="wrap foot-row">
+    <div class="foot-brand"><img src="img/logo.webp" alt="" width="54" height="54"><p data-t="foot_p">Le plaisir du voyage. Agence agréée, licence N° 028/91.</p></div>
+    <nav>
+      <a href="#circuits" data-t="nav_circ">Circuits</a>
+      <a href="#experiences" data-t="nav_exp">Expériences</a>
+      <a href="#contact" data-t="nav_contact">Contact</a>
+    </nav>
+    <p class="foot-c">© <span id="yr"></span> Hoggar Soleil · <span data-t="foot_by">Site par</span> <a href="https://www.instagram.com/kyora_digital/" target="_blank" rel="noopener">Kyora Digital</a></p>
+  </div>
+</footer>
+
+<!-- DETAIL DRAWER -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg" data-close></div>
+  <article class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <button class="drawer-x" data-close aria-label="Fermer">✕</button>
+    <div class="d-hero"><img id="dImg" alt=""><div class="d-hero-txt"><span id="dTag"></span><h3 id="dTitle"></h3><p id="dMeta"></p></div></div>
+    <div class="d-body">
+      <div class="d-days">
+        <p class="d-note" id="dNote"></p>
+        <ol id="dDays"></ol>
+      </div>
+      <aside class="d-book">
+        <b id="dDur"></b>
+        <p data-t="d_price">Tarif sur demande, selon le nombre de voyageurs et la saison.</p>
+        <a class="btn btn-sun" id="dAsk" href="#contact" data-t="d_ask">Demander ce circuit</a>
+        <a class="btn btn-ghost" href="tel:+21329314972" data-t="d_call">Appeler l'agence</a>
+      </aside>
+    </div>
+  </article>
+</div>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
